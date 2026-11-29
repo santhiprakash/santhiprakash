@@ -7,12 +7,12 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 272,
-    "repos": 49,
-    "submitted": 686,
+    "merged": 257,
+    "repos": 48,
+    "submitted": 670,
     "open": 55,
-    "merge_rate_pct": 39.7,
-    "last_30_days": 70,
+    "merge_rate_pct": 38.4,
+    "last_30_days": 67,
     "months": [
       "2026-06",
       "2026-07",
@@ -40,24 +40,24 @@
       },
       {
         "month": "2026-10",
-        "merged": 46
+        "merged": 33
       },
       {
         "month": "2026-11",
-        "merged": 63
+        "merged": 61
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 165,
+        "merged": 150,
         "by_month": [
           0,
           40,
           44,
           33,
-          27,
-          21
+          14,
+          19
         ]
       },
       {
@@ -139,10 +139,6 @@
         "merged": 19
       },
       {
-        "repo": "Emanuele-web04/synara",
-        "merged": 15
-      },
-      {
         "repo": "heygen-com/hyperframes",
         "merged": 12
       },
@@ -161,6 +157,10 @@
       {
         "repo": "prettier/prettier",
         "merged": 8
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "merged": 7
       }
     ],
     "latest": [
@@ -188,7 +188,7 @@
     ]
   },
   "ai_disclosure": {
-    "states_assistance": 73,
+    "states_assistance": 70,
     "named_tool": {
       "Cursor": 7,
       "Grok": 2,
