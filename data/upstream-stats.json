@@ -7,12 +7,12 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 257,
+    "merged": 259,
     "repos": 48,
     "submitted": 670,
-    "open": 55,
-    "merge_rate_pct": 38.4,
-    "last_30_days": 67,
+    "open": 52,
+    "merge_rate_pct": 38.7,
+    "last_30_days": 65,
     "months": [
       "2026-06",
       "2026-07",
@@ -44,32 +44,32 @@
       },
       {
         "month": "2026-11",
-        "merged": 61
+        "merged": 63
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 150,
+        "merged": 155,
         "by_month": [
           0,
           40,
           44,
           33,
           14,
-          19
+          24
         ]
       },
       {
         "language": "Go",
-        "merged": 34,
+        "merged": 30,
         "by_month": [
           0,
           0,
           0,
           6,
           10,
-          18
+          14
         ]
       },
       {
@@ -124,7 +124,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 40
+        "merged": 41
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -165,25 +165,25 @@
     ],
     "latest": [
       {
+        "repo": "crystal-lang/crystal",
+        "number": 17982,
+        "title": "Fix superclass of Pointer, Tuple, NamedTuple, StaticArray and Proc instances",
+        "url": "https://github.com/crystal-lang/crystal/pull/17982",
+        "merged_at": "2026-11-29"
+      },
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "number": 7326,
+        "title": "fix(vault): Bitwarden logins with no web address list instead of vanishing",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/7326",
+        "merged_at": "2026-11-29"
+      },
+      {
         "repo": "reactive-resume/reactive-resume",
         "number": 4011,
         "title": "fix(pdf): keep inline skill names on one line and share the row baseline",
         "url": "https://github.com/reactive-resume/reactive-resume/pull/4011",
         "merged_at": "2026-11-27"
-      },
-      {
-        "repo": "marketcalls/openalgo",
-        "number": 2509,
-        "title": "fix(dhan): stop the websocket parser spinning on a sub-header packet length",
-        "url": "https://github.com/marketcalls/openalgo/pull/2509",
-        "merged_at": "2026-11-26"
-      },
-      {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 7445,
-        "title": "fix(prompt): keep the phone section out of the stable prompt half",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/7445",
-        "merged_at": "2026-11-26"
       }
     ]
   },
