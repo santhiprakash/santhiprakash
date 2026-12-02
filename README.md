@@ -7,9 +7,9 @@ I run Azure operations for client tenants, land fixes in open-source projects pe
 
 [santhiprakash.com](https://santhiprakash.com) · [LinkedIn](https://linkedin.com/in/santhiprakashb) · [YouTube](https://www.youtube.com/@santhiprakashb) · [connect@santhiprakash.com](mailto:connect@santhiprakash.com)
 
-## 261 fixes landed upstream
+## 263 fixes landed upstream
 
-Merged into other people's projects, counted 1 Dec 2026.
+Merged into other people's projects, counted 3 Dec 2026.
 
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/panel-lanes.svg" />

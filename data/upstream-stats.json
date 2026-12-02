@@ -7,12 +7,12 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 261,
+    "merged": 263,
     "repos": 49,
     "submitted": 671,
-    "open": 50,
-    "merge_rate_pct": 38.9,
-    "last_30_days": 62,
+    "open": 48,
+    "merge_rate_pct": 39.2,
+    "last_30_days": 63,
     "months": [
       "2026-07",
       "2026-08",
@@ -44,7 +44,7 @@
       },
       {
         "month": "2026-12",
-        "merged": 1
+        "merged": 3
       }
     ],
     "by_language": [
@@ -62,14 +62,14 @@
       },
       {
         "language": "Go",
-        "merged": 31,
+        "merged": 32,
         "by_month": [
           0,
           0,
           6,
           10,
           14,
-          1
+          2
         ]
       },
       {
@@ -98,14 +98,14 @@
       },
       {
         "language": "Nim",
-        "merged": 7,
+        "merged": 8,
         "by_month": [
           0,
           0,
           0,
           1,
           6,
-          0
+          1
         ]
       },
       {
@@ -155,40 +155,40 @@
         "merged": 9
       },
       {
-        "repo": "prettier/prettier",
+        "repo": "nim-lang/Nim",
         "merged": 8
       },
       {
-        "repo": "nim-lang/Nim",
-        "merged": 7
+        "repo": "prettier/prettier",
+        "merged": 8
       }
     ],
     "latest": [
+      {
+        "repo": "prometheus-operator/prometheus-operator",
+        "number": 9021,
+        "title": "fix(alertmanager): drop template validation for route label values",
+        "url": "https://github.com/prometheus-operator/prometheus-operator/pull/9021",
+        "merged_at": "2026-12-02"
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "number": 26833,
+        "title": "fixes #26830; semexprs: no ConvFromXtoItselfNotNeeded on sum-type-driven conversions",
+        "url": "https://github.com/nim-lang/Nim/pull/26833",
+        "merged_at": "2026-12-01"
+      },
       {
         "repo": "argoproj/argo-workflows",
         "number": 17379,
         "title": "fix(sqldb): keep in-use session open across reconnect",
         "url": "https://github.com/argoproj/argo-workflows/pull/17379",
         "merged_at": "2026-12-01"
-      },
-      {
-        "repo": "crystal-lang/crystal",
-        "number": 17983,
-        "title": "Fix lib fun declaration un-defining a preceding Crystal fun",
-        "url": "https://github.com/crystal-lang/crystal/pull/17983",
-        "merged_at": "2026-11-30"
-      },
-      {
-        "repo": "crystal-lang/crystal",
-        "number": 17982,
-        "title": "Fix superclass of Pointer, Tuple, NamedTuple, StaticArray and Proc instances",
-        "url": "https://github.com/crystal-lang/crystal/pull/17982",
-        "merged_at": "2026-11-29"
       }
     ]
   },
   "ai_disclosure": {
-    "states_assistance": 70,
+    "states_assistance": 71,
     "named_tool": {
       "Cursor": 7,
       "Grok": 2,
