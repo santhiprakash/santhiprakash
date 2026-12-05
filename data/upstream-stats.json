@@ -7,11 +7,11 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 263,
-    "repos": 49,
-    "submitted": 671,
+    "merged": 265,
+    "repos": 50,
+    "submitted": 673,
     "open": 48,
-    "merge_rate_pct": 39.2,
+    "merge_rate_pct": 39.4,
     "last_30_days": 63,
     "months": [
       "2026-07",
@@ -44,32 +44,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 3
+        "merged": 5
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 155,
+        "merged": 156,
         "by_month": [
           40,
           44,
           33,
           14,
           24,
-          0
+          1
         ]
       },
       {
         "language": "Go",
-        "merged": 32,
+        "merged": 33,
         "by_month": [
           0,
           0,
           6,
           10,
           14,
-          2
+          3
         ]
       },
       {
@@ -136,7 +136,7 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 19
+        "merged": 20
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -165,25 +165,25 @@
     ],
     "latest": [
       {
+        "repo": "oblien/openship",
+        "number": 1878,
+        "title": "fix(compose): import service env_file variables instead of dropping them",
+        "url": "https://github.com/oblien/openship/pull/1878",
+        "merged_at": "2026-12-05"
+      },
+      {
+        "repo": "cri-o/cri-o",
+        "number": 10550,
+        "title": "statsserver: skip dead disk stats collection on the CRI stats path",
+        "url": "https://github.com/cri-o/cri-o/pull/10550",
+        "merged_at": "2026-12-04"
+      },
+      {
         "repo": "prometheus-operator/prometheus-operator",
         "number": 9021,
         "title": "fix(alertmanager): drop template validation for route label values",
         "url": "https://github.com/prometheus-operator/prometheus-operator/pull/9021",
         "merged_at": "2026-12-02"
-      },
-      {
-        "repo": "nim-lang/Nim",
-        "number": 26833,
-        "title": "fixes #26830; semexprs: no ConvFromXtoItselfNotNeeded on sum-type-driven conversions",
-        "url": "https://github.com/nim-lang/Nim/pull/26833",
-        "merged_at": "2026-12-01"
-      },
-      {
-        "repo": "argoproj/argo-workflows",
-        "number": 17379,
-        "title": "fix(sqldb): keep in-use session open across reconnect",
-        "url": "https://github.com/argoproj/argo-workflows/pull/17379",
-        "merged_at": "2026-12-01"
       }
     ]
   },
