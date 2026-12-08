@@ -9,10 +9,10 @@
   "upstream": {
     "merged": 265,
     "repos": 50,
-    "submitted": 673,
-    "open": 48,
-    "merge_rate_pct": 39.4,
-    "last_30_days": 59,
+    "submitted": 680,
+    "open": 52,
+    "merge_rate_pct": 39,
+    "last_30_days": 57,
     "months": [
       "2026-07",
       "2026-08",
