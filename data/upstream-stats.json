@@ -7,12 +7,12 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 265,
+    "merged": 267,
     "repos": 50,
-    "submitted": 680,
-    "open": 52,
-    "merge_rate_pct": 39,
-    "last_30_days": 57,
+    "submitted": 688,
+    "open": 57,
+    "merge_rate_pct": 38.8,
+    "last_30_days": 56,
     "months": [
       "2026-07",
       "2026-08",
@@ -44,7 +44,7 @@
       },
       {
         "month": "2026-12",
-        "merged": 5
+        "merged": 7
       }
     ],
     "by_language": [
@@ -62,14 +62,14 @@
       },
       {
         "language": "Go",
-        "merged": 33,
+        "merged": 34,
         "by_month": [
           0,
           0,
           6,
           10,
           14,
-          3
+          4
         ]
       },
       {
@@ -98,14 +98,14 @@
       },
       {
         "language": "Nim",
-        "merged": 8,
+        "merged": 9,
         "by_month": [
           0,
           0,
           0,
           1,
           6,
-          1
+          2
         ]
       },
       {
@@ -151,12 +151,12 @@
         "merged": 11
       },
       {
-        "repo": "openclaw/openclaw",
+        "repo": "nim-lang/Nim",
         "merged": 9
       },
       {
-        "repo": "nim-lang/Nim",
-        "merged": 8
+        "repo": "openclaw/openclaw",
+        "merged": 9
       },
       {
         "repo": "prettier/prettier",
@@ -165,25 +165,25 @@
     ],
     "latest": [
       {
+        "repo": "cri-o/cri-o",
+        "number": 10679,
+        "title": "server: report the requested image when the container image has no name",
+        "url": "https://github.com/cri-o/cri-o/pull/10679",
+        "merged_at": "2026-12-08"
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "number": 26911,
+        "title": "fixes #26875; asyncstreams: don't keep a self-capturing callback closure",
+        "url": "https://github.com/nim-lang/Nim/pull/26911",
+        "merged_at": "2026-12-08"
+      },
+      {
         "repo": "oblien/openship",
         "number": 1878,
         "title": "fix(compose): import service env_file variables instead of dropping them",
         "url": "https://github.com/oblien/openship/pull/1878",
         "merged_at": "2026-12-05"
-      },
-      {
-        "repo": "cri-o/cri-o",
-        "number": 10550,
-        "title": "statsserver: skip dead disk stats collection on the CRI stats path",
-        "url": "https://github.com/cri-o/cri-o/pull/10550",
-        "merged_at": "2026-12-04"
-      },
-      {
-        "repo": "prometheus-operator/prometheus-operator",
-        "number": 9021,
-        "title": "fix(alertmanager): drop template validation for route label values",
-        "url": "https://github.com/prometheus-operator/prometheus-operator/pull/9021",
-        "merged_at": "2026-12-02"
       }
     ]
   },
