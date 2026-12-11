@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 288,
-    "repos": 51,
-    "submitted": 713,
-    "open": 58,
-    "closed_unmerged": 367,
-    "commits": 337,
-    "merge_rate_pct": 40.4,
-    "last_30_days": 59,
+    "merged": 291,
+    "repos": 52,
+    "submitted": 719,
+    "open": 60,
+    "closed_unmerged": 368,
+    "commits": 340,
+    "merge_rate_pct": 40.5,
+    "last_30_days": 61,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 12
+        "merged": 15
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 169,
+        "merged": 171,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          2
+          4
         ]
       },
       {
@@ -142,7 +142,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 16
+        "merged": 18
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -204,11 +204,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 16,
-        "submitted": 20,
-        "open": 1,
-        "closed_unmerged": 3,
-        "commits": 16,
+        "merged": 18,
+        "submitted": 22,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 18,
         "language": "TypeScript"
       },
       {
@@ -223,8 +223,8 @@
       {
         "repo": "marketcalls/openalgo",
         "merged": 12,
-        "submitted": 15,
-        "open": 1,
+        "submitted": 16,
+        "open": 2,
         "closed_unmerged": 2,
         "commits": 12,
         "language": "Python"
@@ -232,8 +232,8 @@
       {
         "repo": "henrygd/beszel",
         "merged": 11,
-        "submitted": 17,
-        "open": 2,
+        "submitted": 18,
+        "open": 3,
         "closed_unmerged": 4,
         "commits": 11,
         "language": "Go"
@@ -518,6 +518,15 @@
         "language": "Go"
       },
       {
+        "repo": "dexidp/dex",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
         "repo": "envoyproxy/envoy",
         "merged": 1,
         "submitted": 3,
@@ -545,6 +554,15 @@
         "language": "Rust"
       },
       {
+        "repo": "nlohmann/json",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "C++"
+      },
+      {
         "repo": "solidjs/solid",
         "merged": 1,
         "submitted": 3,
@@ -559,15 +577,6 @@
         "submitted": 3,
         "open": 1,
         "closed_unmerged": 1,
-        "commits": 1,
-        "language": "Go"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 1,
-        "submitted": 2,
-        "open": 1,
-        "closed_unmerged": 0,
         "commits": 1,
         "language": "Go"
       },
@@ -941,15 +950,6 @@
         "language": "TypeScript"
       },
       {
-        "repo": "nlohmann/json",
-        "merged": 0,
-        "submitted": 2,
-        "open": 2,
-        "closed_unmerged": 0,
-        "commits": 0,
-        "language": "C++"
-      },
-      {
         "repo": "nuxt/nuxt",
         "merged": 0,
         "submitted": 2,
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 9324,
-        "title": "fix(server): let a chat follow its bot's folder when the pinned folder is gone",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/9324",
-        "merged_at": "2026-12-10"
+        "repo": "Emanuele-web04/synara",
+        "number": 2561,
+        "title": "fix(web): stop file chips resolving to multi-line tool output",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2561",
+        "merged_at": "2026-12-11"
       },
       {
-        "repo": "saltstack/salt",
-        "number": 71051,
-        "title": "Do not downgrade watch requisites on the salt-ssh master",
-        "url": "https://github.com/saltstack/salt/pull/71051",
-        "merged_at": "2026-12-10"
+        "repo": "Emanuele-web04/synara",
+        "number": 2544,
+        "title": "docs(providers): document the turn inactivity host override",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2544",
+        "merged_at": "2026-12-11"
       },
       {
-        "repo": "fleetdm/fleet",
-        "number": 58971,
-        "title": "Cancel queued in-house app installs when an in-house app is edited",
-        "url": "https://github.com/fleetdm/fleet/pull/58971",
-        "merged_at": "2026-12-09"
+        "repo": "nlohmann/json",
+        "number": 6148,
+        "title": "Use the DOM key index for indexable objects in the binary readers",
+        "url": "https://github.com/nlohmann/json/pull/6148",
+        "merged_at": "2026-12-11"
       }
     ]
   },
