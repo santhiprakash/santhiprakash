@@ -36,6 +36,17 @@
     { "name": "Devin", "role": "fleet", "reading": ["{named_tool.Devin} upstream PR"] },
     { "name": "Grok CLI", "role": "fleet", "reading": ["{named_tool.Grok} upstream PRs"] }
   ],
+  "projects": [
+    { "name": "Synara", "repo": "Emanuele-web04/synara", "areas": "Coding-agent workspace — server behavior and the web UI" },
+    { "name": "Reactive Resume", "repo": "reactive-resume/reactive-resume", "areas": "Privacy-first resume builder — forms, schema, a11y" },
+    { "name": "OpenMausBot", "repo": "milind-soni/OpenMausBot", "areas": "Agentic desktop bot — Electron, Windows/macOS edge cases" },
+    { "name": "Remotion", "repo": "remotion-dev/remotion", "areas": "Programmatic video with React" },
+    { "name": "HyperFrames", "repo": "heygen-com/hyperframes", "areas": "HTML-to-video tooling for agents" },
+    { "name": "OpenShip", "repo": "oblien/openship", "areas": "Self-hosted deployment platform" },
+    { "name": "OpenAlgo", "repo": "marketcalls/openalgo", "areas": "Algorithmic trading platform — sandbox orders and docs" },
+    { "name": "Beszel", "repo": "henrygd/beszel", "areas": "Lightweight server monitoring" },
+    { "name": "Prettier", "repo": "prettier/prettier", "areas": "Opinionated code formatting" }
+  ],
   "cards": [
     {
       "title": "Production VM · admin locked out of RDP",

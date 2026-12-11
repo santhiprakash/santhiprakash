@@ -7,12 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 270,
-    "repos": 50,
-    "submitted": 692,
-    "open": 56,
-    "merge_rate_pct": 39,
-    "last_30_days": 58,
+    "merged": 288,
+    "repos": 51,
+    "submitted": 713,
+    "open": 58,
+    "closed_unmerged": 367,
+    "commits": 337,
+    "merge_rate_pct": 40.4,
+    "last_30_days": 59,
     "months": [
       "2026-07",
       "2026-08",
@@ -36,52 +38,52 @@
       },
       {
         "month": "2026-10",
-        "merged": 33
+        "merged": 46
       },
       {
         "month": "2026-11",
-        "merged": 64
+        "merged": 67
       },
       {
         "month": "2026-12",
-        "merged": 10
+        "merged": 12
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 156,
+        "merged": 169,
         "by_month": [
           40,
           44,
           33,
-          14,
-          24,
-          1
+          27,
+          23,
+          2
         ]
       },
       {
         "language": "Go",
-        "merged": 36,
+        "merged": 40,
         "by_month": [
           0,
           0,
           6,
           10,
-          14,
+          18,
           6
         ]
       },
       {
         "language": "Python",
-        "merged": 22,
+        "merged": 23,
         "by_month": [
           7,
           5,
           1,
           3,
           6,
-          0
+          1
         ]
       },
       {
@@ -124,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 41
+        "merged": 42
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -137,6 +139,10 @@
       {
         "repo": "oblien/openship",
         "merged": 20
+      },
+      {
+        "repo": "Emanuele-web04/synara",
+        "merged": 16
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -157,38 +163,990 @@
       {
         "repo": "openclaw/openclaw",
         "merged": 9
+      }
+    ],
+    "projects": [
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "merged": 42,
+        "submitted": 51,
+        "open": 3,
+        "closed_unmerged": 6,
+        "commits": 55,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "reactive-resume/reactive-resume",
+        "merged": 31,
+        "submitted": 39,
+        "open": 3,
+        "closed_unmerged": 5,
+        "commits": 30,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "remotion-dev/remotion",
+        "merged": 26,
+        "submitted": 51,
+        "open": 0,
+        "closed_unmerged": 25,
+        "commits": 26,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "oblien/openship",
+        "merged": 20,
+        "submitted": 37,
+        "open": 0,
+        "closed_unmerged": 17,
+        "commits": 23,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Emanuele-web04/synara",
+        "merged": 16,
+        "submitted": 20,
+        "open": 1,
+        "closed_unmerged": 3,
+        "commits": 16,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "heygen-com/hyperframes",
+        "merged": 12,
+        "submitted": 21,
+        "open": 1,
+        "closed_unmerged": 8,
+        "commits": 12,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "marketcalls/openalgo",
+        "merged": 12,
+        "submitted": 15,
+        "open": 1,
+        "closed_unmerged": 2,
+        "commits": 12,
+        "language": "Python"
+      },
+      {
+        "repo": "henrygd/beszel",
+        "merged": 11,
+        "submitted": 17,
+        "open": 2,
+        "closed_unmerged": 4,
+        "commits": 11,
+        "language": "Go"
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "merged": 10,
+        "submitted": 15,
+        "open": 2,
+        "closed_unmerged": 3,
+        "commits": 10,
+        "language": "Nim"
+      },
+      {
+        "repo": "openclaw/openclaw",
+        "merged": 9,
+        "submitted": 35,
+        "open": 0,
+        "closed_unmerged": 26,
+        "commits": 9,
+        "language": "TypeScript"
       },
       {
         "repo": "prettier/prettier",
-        "merged": 8
+        "merged": 8,
+        "submitted": 28,
+        "open": 0,
+        "closed_unmerged": 20,
+        "commits": 8,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "risa-labs-inc/BossConsole",
+        "merged": 6,
+        "submitted": 8,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 1,
+        "language": "Kotlin"
+      },
+      {
+        "repo": "prometheus/docs",
+        "merged": 5,
+        "submitted": 8,
+        "open": 0,
+        "closed_unmerged": 3,
+        "commits": 5,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "unstablebuild/rune",
+        "merged": 5,
+        "submitted": 8,
+        "open": 1,
+        "closed_unmerged": 2,
+        "commits": 5,
+        "language": "Go"
+      },
+      {
+        "repo": "mautic/mautic",
+        "merged": 4,
+        "submitted": 7,
+        "open": 3,
+        "closed_unmerged": 0,
+        "commits": 15,
+        "language": "PHP"
+      },
+      {
+        "repo": "koalaman/shellcheck",
+        "merged": 4,
+        "submitted": 6,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 5,
+        "language": "Haskell"
+      },
+      {
+        "repo": "addyosmani/agent-skills",
+        "merged": 4,
+        "submitted": 5,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 6,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "usememos/memos",
+        "merged": 4,
+        "submitted": 5,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 4,
+        "language": "Go"
+      },
+      {
+        "repo": "vitejs/vite",
+        "merged": 3,
+        "submitted": 17,
+        "open": 0,
+        "closed_unmerged": 14,
+        "commits": 3,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Tracer-Cloud/opensre",
+        "merged": 3,
+        "submitted": 14,
+        "open": 0,
+        "closed_unmerged": 11,
+        "commits": 3,
+        "language": "Python"
+      },
+      {
+        "repo": "crystal-lang/crystal",
+        "merged": 3,
+        "submitted": 6,
+        "open": 1,
+        "closed_unmerged": 2,
+        "commits": 3,
+        "language": "Crystal"
+      },
+      {
+        "repo": "knadh/listmonk",
+        "merged": 3,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 3,
+        "commits": 3,
+        "language": "Go"
+      },
+      {
+        "repo": "saltstack/salt",
+        "merged": 3,
+        "submitted": 5,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Python"
+      },
+      {
+        "repo": "TarunTomar122/better-voice",
+        "merged": 3,
+        "submitted": 5,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 3,
+        "language": "Swift"
+      },
+      {
+        "repo": "fleetdm/fleet",
+        "merged": 3,
+        "submitted": 4,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "Go"
+      },
+      {
+        "repo": "paperclipai/paperclip",
+        "merged": 2,
+        "submitted": 7,
+        "open": 1,
+        "closed_unmerged": 4,
+        "commits": 2,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "affaan-m/ECC",
+        "merged": 2,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 24,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "docker/docs",
+        "merged": 2,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 2,
+        "language": "Markdown"
+      },
+      {
+        "repo": "freeCodeCamp/freeCodeCamp",
+        "merged": 2,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 2,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "open-telemetry/opentelemetry.io",
+        "merged": 2,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 2,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "cri-o/cri-o",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "Go"
+      },
+      {
+        "repo": "goreleaser/goreleaser",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Go"
+      },
+      {
+        "repo": "lldpd/lldpd",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "C"
+      },
+      {
+        "repo": "navidrome/navidrome",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Go"
+      },
+      {
+        "repo": "nicolargo/glances",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Python"
+      },
+      {
+        "repo": "prometheus-operator/prometheus-operator",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Go"
+      },
+      {
+        "repo": "tox-dev/tox",
+        "merged": 2,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Python"
+      },
+      {
+        "repo": "argoproj/argo-workflows",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "casdoor/casdoor",
+        "merged": 1,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "envoyproxy/envoy",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "C++"
+      },
+      {
+        "repo": "exmergo/dex",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Python"
+      },
+      {
+        "repo": "hardbeat920/monocode",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Rust"
+      },
+      {
+        "repo": "solidjs/solid",
+        "merged": 1,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 1,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "VictoriaMetrics/VictoriaMetrics",
+        "merged": 1,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "dexidp/dex",
+        "merged": 1,
+        "submitted": 2,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "HoneyTyagii/archify",
+        "merged": 1,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "ConardLi/garden-skills",
+        "merged": 1,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "go-delve/delve",
+        "merged": 1,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "mautic/api-library",
+        "merged": 1,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "PHP"
+      },
+      {
+        "repo": "ryansolid/dom-expressions",
+        "merged": 1,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "tailscale/tailscale",
+        "merged": 1,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
+        "repo": "block/buzz",
+        "merged": 0,
+        "submitted": 25,
+        "open": 0,
+        "closed_unmerged": 25,
+        "commits": 0,
+        "language": "Rust"
+      },
+      {
+        "repo": "NousResearch/hermes-agent",
+        "merged": 0,
+        "submitted": 21,
+        "open": 1,
+        "closed_unmerged": 20,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "OpenHands/OpenHands",
+        "merged": 0,
+        "submitted": 16,
+        "open": 0,
+        "closed_unmerged": 16,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Kilo-Org/kilocode",
+        "merged": 0,
+        "submitted": 12,
+        "open": 0,
+        "closed_unmerged": 12,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "continuedev/continue",
+        "merged": 0,
+        "submitted": 11,
+        "open": 0,
+        "closed_unmerged": 11,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Graphify-Labs/graphify",
+        "merged": 0,
+        "submitted": 8,
+        "open": 0,
+        "closed_unmerged": 8,
+        "commits": 5,
+        "language": "Python"
+      },
+      {
+        "repo": "agenda/agenda",
+        "merged": 0,
+        "submitted": 7,
+        "open": 0,
+        "closed_unmerged": 7,
+        "commits": 0,
+        "language": "HTML"
+      },
+      {
+        "repo": "OpenHands/software-agent-sdk",
+        "merged": 0,
+        "submitted": 7,
+        "open": 0,
+        "closed_unmerged": 7,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "bmad-code-org/BMAD-METHOD",
+        "merged": 0,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 6,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "merged": 0,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 6,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "anomalyco/opencode",
+        "merged": 0,
+        "submitted": 5,
+        "open": 0,
+        "closed_unmerged": 5,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "crewAIInc/crewAI",
+        "merged": 0,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "jqlang/jq",
+        "merged": 0,
+        "submitted": 4,
+        "open": 1,
+        "closed_unmerged": 3,
+        "commits": 0,
+        "language": "C"
+      },
+      {
+        "repo": "OpenHands/automation",
+        "merged": 0,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 4,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "honojs/hono",
+        "merged": 0,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 3,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "trycompai/crm",
+        "merged": 0,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 3,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "agronholm/anyio",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "anchore/syft",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "ansible/ansible-lint",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "cline/cline",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "CodebuffAI/freebuff",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "dagger/dagger",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "DietrichGebert/ponytail",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "elabftw/elabftw",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "PHP"
+      },
+      {
+        "repo": "emersion/mako",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "C"
+      },
+      {
+        "repo": "etcd-io/etcd",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "gastownhall/gascity",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "git-lfs/git-lfs",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "grafana/loki",
+        "merged": 0,
+        "submitted": 2,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "hashicorp/nomad",
+        "merged": 0,
+        "submitted": 2,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "helix-editor/helix",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "Rust"
+      },
+      {
+        "repo": "janhq/jan",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "Rust"
+      },
+      {
+        "repo": "jellyfin/jellyfin",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "C#"
+      },
+      {
+        "repo": "kubevirt/kubevirt",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "microsoft/vscode",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "nlohmann/json",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "C++"
+      },
+      {
+        "repo": "nuxt/nuxt",
+        "merged": 0,
+        "submitted": 2,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "rclone/rclone",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "tt-a1i/archify",
+        "merged": 0,
+        "submitted": 2,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "JavaScript"
+      },
+      {
+        "repo": "Zackriya-Solutions/meetily",
+        "merged": 0,
+        "submitted": 2,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Rust"
+      },
+      {
+        "repo": "actualbudget/actual",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "gitui-org/gitui",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Rust"
+      },
+      {
+        "repo": "kopia/kopia",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "kyverno/kyverno",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "mikefarah/yq",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "mvdan/sh",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "nats-io/nats-server",
+        "merged": 0,
+        "submitted": 1,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "neovim/neovim",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Vim Script"
+      },
+      {
+        "repo": "pressly/goose",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "restic/restic",
+        "merged": 0,
+        "submitted": 1,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "scrapy/scrapy",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "sqlfluff/sqlfluff",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Python"
+      },
+      {
+        "repo": "valkey-io/valkey",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "C"
+      },
+      {
+        "repo": "VictoriaMetrics/metricsql",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Go"
+      },
+      {
+        "repo": "warpdotdev/warp",
+        "merged": 0,
+        "submitted": 1,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 0,
+        "language": "Rust"
       }
     ],
     "latest": [
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "number": 9324,
+        "title": "fix(server): let a chat follow its bot's folder when the pinned folder is gone",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/9324",
+        "merged_at": "2026-12-10"
+      },
+      {
+        "repo": "saltstack/salt",
+        "number": 71051,
+        "title": "Do not downgrade watch requisites on the salt-ssh master",
+        "url": "https://github.com/saltstack/salt/pull/71051",
+        "merged_at": "2026-12-10"
+      },
       {
         "repo": "fleetdm/fleet",
         "number": 58971,
         "title": "Cancel queued in-house app installs when an in-house app is edited",
         "url": "https://github.com/fleetdm/fleet/pull/58971",
         "merged_at": "2026-12-09"
-      },
-      {
-        "repo": "nim-lang/Nim",
-        "number": 26913,
-        "title": "fixes #26874; httpclient: free default SSL contexts on thread exit",
-        "url": "https://github.com/nim-lang/Nim/pull/26913",
-        "merged_at": "2026-12-09"
-      },
-      {
-        "repo": "fleetdm/fleet",
-        "number": 58778,
-        "title": "Fix batch script runs marking hosts incompatible for upper-case script extensions",
-        "url": "https://github.com/fleetdm/fleet/pull/58778",
-        "merged_at": "2026-12-09"
       }
     ]
   },
   "ai_disclosure": {
-    "states_assistance": 73,
+    "states_assistance": 76,
     "named_tool": {
       "Cursor": 7,
       "Grok": 2,

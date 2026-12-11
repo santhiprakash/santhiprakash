@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
  * Recomputes the "N fixes landed upstream" headline in README.md and writes
- * data/upstream-stats.json — the numbers the panels and badges read.
+ * data/upstream-stats.json — the numbers the panels and project table read.
  * Runs daily from .github/workflows/upstream-count.yml, or by hand:
  *   GH_TOKEN=<token> node scripts/upstream-count.mjs
  *
- * Source is the GitHub search index — the same source as the shields.io badges in
- * README.md. The list-pull-requests REST endpoint is not usable here: it silently
- * ignores `creator=`. Definition and exclusions: MAINTAINING.md.
+ * Pull requests come from the user.pullRequests connection, not GitHub's search
+ * index: the index can omit old merged pull requests, which makes search-based
+ * badges undercount. Commits are counted from each repository's default-branch
+ * history. Definition and exclusions: MAINTAINING.md.
  */
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -22,15 +23,20 @@ const TOP_REPOS_KEPT = 10;
 const LATEST_KEPT = 3;
 const MAX_ATTEMPTS = 4;
 const MAX_RATE_LIMIT_WAIT_MS = 10 * 60_000;
+const COMMIT_FETCH_CONCURRENCY = 6;
 const DAY_MS = 24 * 60 * 60_000;
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const README_PATH = join(ROOT, 'README.md');
+const PROFILE_PATH = join(ROOT, 'data', 'profile.json');
 const DATA_PATH = join(ROOT, 'data', 'upstream-stats.json');
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
 
 const HEADLINE_PATTERN = /^## (\d+) fixes landed upstream$/m;
-const COUNTED_PATTERN = /^Merged into other people's projects, counted \d{1,2} \w{3} \d{4}\.$/m;
+const COUNTED_PATTERN = /^Merged into other people's projects(?:, counted|; these counts last changed) \d{1,2} \w{3} \d{4}\.$/m;
+const COMMIT_TOTAL_PATTERN = /^GitHub attributes (\d+)(?: non-merge)?(?: default-branch)? commits (?:across those projects|on those projects' default branches)\.$/m;
+const PROJECT_TABLE_START = '<!-- upstream-projects:start -->';
+const PROJECT_TABLE_END = '<!-- upstream-projects:end -->';
 
 /** Authorship disclosures an upstream pull request body can carry. */
 const AI_STATEMENT_PATTERN =
@@ -41,14 +47,24 @@ const NAMED_TOOL_PATTERNS = [
   ['Devin', /\*\*AI:\*\*[^\n]*Devin/i],
 ];
 
-const PR_FIELDS = 'number title url closedAt body repository { nameWithOwner primaryLanguage { name } }';
+const PR_FIELDS =
+  'number title url state merged mergedAt closedAt createdAt body author { login } repository { nameWithOwner isPrivate owner { login } primaryLanguage { name } }';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const round1 = (value) => Math.round(value * 10) / 10;
 const repoOf = (pr) => pr.repository.nameWithOwner;
-const ownerOf = (pr) => repoOf(pr).split('/')[0];
-const isUpstream = (pr) => !EXCLUDED_OWNERS.includes(ownerOf(pr));
+const ownerOf = (pr) => pr.repository.owner.login.toLowerCase();
+const isMerged = (pr) => pr.merged || Boolean(pr.mergedAt);
+const mergedTime = (pr) => pr.mergedAt ?? pr.closedAt;
 const monthKey = (iso) => iso.slice(0, 7);
+const escapeRegExp = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/** Public pull requests in other people's projects are the profile's evidence base. */
+const isPublicUpstream = (pr) =>
+  pr.author?.login?.toLowerCase() === LOGIN &&
+  pr.repository &&
+  !pr.repository.isPrivate &&
+  !EXCLUDED_OWNERS.includes(ownerOf(pr));
 
 /** The last MONTHS_KEPT calendar months, oldest first, as YYYY-MM. */
 function recentMonths(now = new Date()) {
@@ -58,6 +74,30 @@ function recentMonths(now = new Date()) {
     months.push(date.toISOString().slice(0, 7));
   }
   return months;
+}
+
+async function responseOrWait(response, attempt, kind) {
+  if (response.status === 403 || response.status === 429) {
+    const resetAt = Number(response.headers.get('x-ratelimit-reset')) * 1000;
+    const retryAfter = Number(response.headers.get('retry-after'));
+    const waitMs = retryAfter
+      ? retryAfter * 1000
+      : resetAt
+        ? resetAt - Date.now() + 1_000
+        : 60_000;
+    if (attempt >= MAX_ATTEMPTS || waitMs > MAX_RATE_LIMIT_WAIT_MS) {
+      throw new Error(`${kind} rate limited; next window in ${Math.round(waitMs / 1000)}s`);
+    }
+    await sleep(Math.max(waitMs, 1_000));
+    return false;
+  }
+  if (response.status >= 500) {
+    if (attempt >= MAX_ATTEMPTS) throw new Error(`${kind} ${response.status}`);
+    await sleep(2_000 * 2 ** attempt);
+    return false;
+  }
+  if (!response.ok) throw new Error(`${kind} ${response.status}`);
+  return true;
 }
 
 async function githubGraphql(query, variables = {}) {
@@ -80,27 +120,7 @@ async function githubGraphql(query, variables = {}) {
       continue;
     }
 
-    // 403/429: the hourly window (x-ratelimit-reset) or a secondary limit (retry-after).
-    if (response.status === 403 || response.status === 429) {
-      const resetAt = Number(response.headers.get('x-ratelimit-reset')) * 1000;
-      const retryAfter = Number(response.headers.get('retry-after'));
-      const waitMs = retryAfter
-        ? retryAfter * 1000
-        : resetAt
-          ? resetAt - Date.now() + 1_000
-          : 60_000;
-      if (attempt >= MAX_ATTEMPTS || waitMs > MAX_RATE_LIMIT_WAIT_MS) {
-        throw new Error(`Rate limited; next window in ${Math.round(waitMs / 1000)}s`);
-      }
-      await sleep(Math.max(waitMs, 1_000));
-      continue;
-    }
-    if (response.status >= 500) {
-      if (attempt >= MAX_ATTEMPTS) throw new Error(`GitHub ${response.status}`);
-      await sleep(2_000 * 2 ** attempt);
-      continue;
-    }
-    if (!response.ok) throw new Error(`GitHub ${response.status}`);
+    if (!(await responseOrWait(response, attempt, 'GitHub GraphQL'))) continue;
 
     const payload = await response.json();
     const errors = (payload.errors ?? []).map((error) => error.message).join('; ');
@@ -115,70 +135,155 @@ async function githubGraphql(query, variables = {}) {
   }
 }
 
-async function searchCount(query) {
-  const data = await githubGraphql('query($q: String!) { search(query: $q, type: ISSUE, first: 1) { issueCount } }', { q: query });
-  return data.search.issueCount;
+async function githubRest(path) {
+  for (let attempt = 0; ; attempt += 1) {
+    let response;
+    try {
+      response = await fetch(`https://api.github.com${path}`, {
+        headers: {
+          accept: 'application/vnd.github+json',
+          authorization: `Bearer ${TOKEN}`,
+          'user-agent': 'upstream-count',
+          'x-github-api-version': '2022-11-28',
+        },
+        signal: AbortSignal.timeout(30_000),
+      });
+    } catch (error) {
+      if (attempt >= MAX_ATTEMPTS) throw error;
+      await sleep(2_000 * 2 ** attempt);
+      continue;
+    }
+
+    if (!(await responseOrWait(response, attempt, `GitHub REST ${path}`))) continue;
+    return response.json();
+  }
 }
 
-async function searchPullRequests(query) {
+/** Every pull request authored by LOGIN, paginated without using the search index. */
+async function authoredPullRequests() {
   const found = [];
   let after = null;
   for (;;) {
     const data = await githubGraphql(
-      `query($q: String!, $after: String) {
-         search(query: $q, type: ISSUE, first: 100, after: $after) {
-           pageInfo { hasNextPage endCursor }
-           nodes { ... on PullRequest { ${PR_FIELDS} } }
+      `query($login: String!, $after: String) {
+         user(login: $login) {
+           pullRequests(first: 100, after: $after, orderBy: { field: CREATED_AT, direction: DESC }) {
+             pageInfo { hasNextPage endCursor }
+             nodes { ${PR_FIELDS} }
+           }
          }
        }`,
-      { q: query, after },
+      { login: LOGIN, after },
     );
-    found.push(...data.search.nodes);
-    if (!data.search.pageInfo.hasNextPage) return found;
-    after = data.search.pageInfo.endCursor;
+    if (!data.user) throw new Error(`GitHub user ${LOGIN} not found`);
+    const pullRequests = data.user.pullRequests;
+    found.push(...pullRequests.nodes);
+    if (!pullRequests.pageInfo.hasNextPage) return found;
+    after = pullRequests.pageInfo.endCursor;
   }
 }
 
+/** Count non-merge commits by LOGIN on a repository's default branch. */
+async function countAuthoredCommits(repo) {
+  const repoPath = repo.split('/').map(encodeURIComponent).join('/');
+  let total = 0;
+  for (let page = 1; page <= 30; page += 1) {
+    const commits = await githubRest(
+      `/repos/${repoPath}/commits?author=${encodeURIComponent(LOGIN)}&per_page=100&page=${page}`,
+    );
+    if (!Array.isArray(commits)) throw new Error(`Unexpected commits response for ${repo}`);
+    total += commits.filter((commit) => (commit.parents?.length ?? 1) <= 1).length;
+    if (commits.length < 100) return total;
+  }
+  throw new Error(`More than 3,000 authored commits in ${repo}; raise the page cap`);
+}
+
+async function mapLimit(items, limit, mapper) {
+  const results = new Array(items.length);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(limit, items.length) }, async () => {
+      while (next < items.length) {
+        const index = next;
+        next += 1;
+        results[index] = await mapper(items[index]);
+      }
+    }),
+  );
+  return results;
+}
+
 async function collectStats() {
-  const excluded = EXCLUDED_OWNERS.map((owner) => `-user:${owner}`).join(' ');
   const months = recentMonths();
   const monthIndex = new Map(months.map((month, i) => [month, i]));
 
-  const merged = await searchPullRequests(`author:${LOGIN} is:pr is:merged`);
-  const upstream = merged.filter(isUpstream);
-  const submitted = await searchCount(`author:${LOGIN} is:pr ${excluded}`);
-  const open = await searchCount(`author:${LOGIN} is:pr is:open ${excluded}`);
+  const authored = await authoredPullRequests();
+  const submittedPrs = authored.filter(isPublicUpstream);
+  const mergedPrs = submittedPrs.filter(isMerged);
+
+  const repoStats = new Map();
+  for (const pr of submittedPrs) {
+    const repo = repoOf(pr);
+    if (!repoStats.has(repo)) {
+      repoStats.set(repo, {
+        repo,
+        language: pr.repository.primaryLanguage?.name ?? 'Other',
+        merged: 0,
+        submitted: 0,
+        open: 0,
+        closed_unmerged: 0,
+        commits: 0,
+      });
+    }
+    const entry = repoStats.get(repo);
+    entry.submitted += 1;
+    if (pr.state === 'OPEN') entry.open += 1;
+    else if (isMerged(pr)) entry.merged += 1;
+    else entry.closed_unmerged += 1;
+  }
+
+  const repos = [...repoStats.keys()];
+  const commitCounts = await mapLimit(repos, COMMIT_FETCH_CONCURRENCY, async (repo) => [
+    repo,
+    await countAuthoredCommits(repo),
+  ]);
+  for (const [repo, commits] of commitCounts) repoStats.get(repo).commits = commits;
 
   const now = Date.now();
   const byMonth = months.map(() => 0);
-  const perRepo = new Map();
   const perLanguage = new Map();
   let last30Days = 0;
-  for (const pr of upstream) {
-    const slot = monthIndex.get(monthKey(pr.closedAt));
-    const repo = repoOf(pr);
+  for (const pr of mergedPrs) {
+    const mergedAt = mergedTime(pr);
+    const slot = monthIndex.get(monthKey(mergedAt));
     const language = pr.repository.primaryLanguage?.name ?? 'Other';
     if (slot !== undefined) byMonth[slot] += 1;
-    perRepo.set(repo, (perRepo.get(repo) ?? 0) + 1);
     const perLang = perLanguage.get(language) ?? { merged: 0, byMonth: months.map(() => 0) };
     perLang.merged += 1;
     if (slot !== undefined) perLang.byMonth[slot] += 1;
     perLanguage.set(language, perLang);
-    if (Date.parse(pr.closedAt) >= now - 30 * DAY_MS) last30Days += 1;
+    if (Date.parse(mergedAt) >= now - 30 * DAY_MS) last30Days += 1;
   }
+
+  const repoRows = [...repoStats.values()].sort(
+    (a, b) => b.merged - a.merged || b.submitted - a.submitted || a.repo.localeCompare(b.repo),
+  );
+  const totalCommits = repoRows.reduce((sum, row) => sum + row.commits, 0);
 
   // Counts cover public upstream pull requests only: that is all a visitor can
   // see, and all the workflow's GITHUB_TOKEN can see (no private-repo access).
-  const bodies = upstream.map((pr) => pr.body ?? '');
+  const bodies = mergedPrs.map((pr) => pr.body ?? '');
   return {
     login: LOGIN,
     excluded_owners: EXCLUDED_OWNERS,
     upstream: {
-      merged: upstream.length,
-      repos: perRepo.size,
-      submitted,
-      open,
-      merge_rate_pct: submitted ? round1((100 * upstream.length) / submitted) : null,
+      merged: mergedPrs.length,
+      repos: repoRows.filter((row) => row.merged > 0).length,
+      submitted: submittedPrs.length,
+      open: repoRows.reduce((sum, row) => sum + row.open, 0),
+      closed_unmerged: repoRows.reduce((sum, row) => sum + row.closed_unmerged, 0),
+      commits: totalCommits,
+      merge_rate_pct: submittedPrs.length ? round1((100 * mergedPrs.length) / submittedPrs.length) : null,
       last_30_days: last30Days,
       months,
       by_month: months.map((month, i) => ({ month, merged: byMonth[i] })),
@@ -186,14 +291,23 @@ async function collectStats() {
         .sort((a, b) => b[1].merged - a[1].merged || a[0].localeCompare(b[0]))
         .slice(0, LANGUAGES_KEPT)
         .map(([language, { merged: count, byMonth: series }]) => ({ language, merged: count, by_month: series })),
-      top_repos: [...perRepo]
-        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      top_repos: repoRows
+        .filter((row) => row.merged > 0)
         .slice(0, TOP_REPOS_KEPT)
-        .map(([repo, count]) => ({ repo, merged: count })),
-      latest: upstream
-        .toSorted((a, b) => b.closedAt.localeCompare(a.closedAt))
+        .map((row) => ({ repo: row.repo, merged: row.merged })),
+      projects: repoRows.map((row) => ({
+        repo: row.repo,
+        merged: row.merged,
+        submitted: row.submitted,
+        open: row.open,
+        closed_unmerged: row.closed_unmerged,
+        commits: row.commits,
+        language: row.language,
+      })),
+      latest: mergedPrs
+        .toSorted((a, b) => mergedTime(b).localeCompare(mergedTime(a)))
         .slice(0, LATEST_KEPT)
-        .map((pr) => ({ repo: repoOf(pr), number: pr.number, title: pr.title, url: pr.url, merged_at: pr.closedAt.slice(0, 10) })),
+        .map((pr) => ({ repo: repoOf(pr), number: pr.number, title: pr.title, url: pr.url, merged_at: mergedTime(pr).slice(0, 10) })),
     },
     ai_disclosure: {
       states_assistance: bodies.filter((body) => AI_STATEMENT_PATTERN.test(body)).length,
@@ -204,13 +318,15 @@ async function collectStats() {
   };
 }
 
-async function refreshHeadline(upstreamMerged) {
+async function refreshHeadline({ merged, commits }) {
   const readme = await readFile(README_PATH, 'utf8');
   const headline = readme.match(HEADLINE_PATTERN);
   if (!headline) throw new Error('Headline "## N fixes landed upstream" not found in README.md');
 
   const current = Number(headline[1]);
-  if (current === upstreamMerged) return { current, changed: false };
+  const commitLine = readme.match(COMMIT_TOTAL_PATTERN);
+  const currentCommits = commitLine ? Number(commitLine[1]) : null;
+  if (current === merged && currentCommits === commits) return { current, changed: false };
 
   const counted = new Intl.DateTimeFormat('en-GB', {
     day: 'numeric',
@@ -218,13 +334,73 @@ async function refreshHeadline(upstreamMerged) {
     year: 'numeric',
     timeZone: 'Asia/Kolkata',
   }).format(new Date());
-  const next = readme
-    .replace(HEADLINE_PATTERN, `## ${upstreamMerged} fixes landed upstream`)
-    .replace(COUNTED_PATTERN, `Merged into other people's projects, counted ${counted}.`);
-  if (!COUNTED_PATTERN.test(next)) throw new Error('"counted <date>" line not found in README.md');
+  let next = readme
+    .replace(HEADLINE_PATTERN, `## ${merged} fixes landed upstream`)
+    .replace(COUNTED_PATTERN, `Merged into other people's projects; these counts last changed ${counted}.`);
+  if (!COUNTED_PATTERN.test(next)) throw new Error('"counts last changed <date>" line not found in README.md');
+
+  const commitText = `GitHub attributes ${commits} non-merge commits on those projects' default branches.`;
+  next = COMMIT_TOTAL_PATTERN.test(next)
+    ? next.replace(COMMIT_TOTAL_PATTERN, commitText)
+    : next.replace(COUNTED_PATTERN, (match) => `${match}\n${commitText}`);
 
   await writeFile(README_PATH, next);
   return { current, changed: true };
+}
+
+const badge = (label, count, color) => `![${count} ${label}](https://img.shields.io/badge/${label}-${count}-${color})`;
+
+function projectTableSection(stats, profile) {
+  const byRepo = new Map(stats.upstream.projects.map((project) => [project.repo, project]));
+  const missing = profile.projects.filter((project) => !byRepo.has(project.repo)).map((project) => project.repo);
+  if (missing.length) throw new Error(`No upstream pull requests found for: ${missing.join(', ')}`);
+
+  const rows = profile.projects.map((project) => {
+    if (project.name.includes('|') || project.areas.includes('|')) {
+      throw new Error(`Project table text cannot contain a pipe: ${project.repo}`);
+    }
+    const counts = byRepo.get(project.repo);
+    return (
+      `| [**${project.name}**](https://github.com/${project.repo}) | ${project.areas} | ` +
+      `${badge('merged', counts.merged, 'C2974A')} | ${badge('submitted', counts.submitted, '14213D')} | ` +
+      `${badge('commits', counts.commits, '35618E')} |`
+    );
+  });
+
+  return [
+    PROJECT_TABLE_START,
+    '### Per project, refreshed daily',
+    '',
+    "Counts come from first-party GitHub pull-request objects and commit history. `Commits` counts non-merge authored commits currently reachable on the default branch; contributor-graph totals can be stale after history rewrites.",
+    '',
+    '| Project | Contribution areas | Merged | Submitted | Commits |',
+    '|:--|:--|:--:|:--:|:--:|',
+    ...rows,
+    PROJECT_TABLE_END,
+  ].join('\n') + '\n\n';
+}
+
+async function refreshProjectTable(stats) {
+  const [readme, profileJson] = await Promise.all([readFile(README_PATH, 'utf8'), readFile(PROFILE_PATH, 'utf8')]);
+  const profile = JSON.parse(profileJson);
+  if (!Array.isArray(profile.projects) || profile.projects.length === 0) {
+    throw new Error('data/profile.json has no projects array');
+  }
+
+  const section = projectTableSection(stats, profile);
+  const markerPattern = new RegExp(`${escapeRegExp(PROJECT_TABLE_START)}[\\s\\S]*?${escapeRegExp(PROJECT_TABLE_END)}\\n*`);
+  let next;
+  if (markerPattern.test(readme)) {
+    next = readme.replace(markerPattern, section);
+  } else {
+    const legacyPattern = /### (?:Live, per project|Per project, refreshed daily)\n[\s\S]*?\n*(?=## Three recent examples)/;
+    if (!legacyPattern.test(readme)) throw new Error('Per-project section not found in README.md');
+    next = readme.replace(legacyPattern, section);
+  }
+
+  if (next === readme) return false;
+  await writeFile(README_PATH, next);
+  return true;
 }
 
 async function writeStats(stats) {
@@ -239,17 +415,18 @@ async function writeStats(stats) {
 async function main() {
   if (!TOKEN) throw new Error('GH_TOKEN is not set');
   const stats = await collectStats();
-  const headline = await refreshHeadline(stats.upstream.merged);
+  const headline = await refreshHeadline(stats.upstream);
+  const tableWritten = await refreshProjectTable(stats);
   const statsWritten = await writeStats(stats);
 
   const { upstream } = stats;
   console.log(
     `upstream merged=${upstream.merged} repos=${upstream.repos} submitted=${upstream.submitted} ` +
-      `open=${upstream.open} last30d=${upstream.last_30_days} | ` +
+      `open=${upstream.open} commits=${upstream.commits} last30d=${upstream.last_30_days} | ` +
       (headline.changed
         ? `headline ${headline.current} -> ${upstream.merged}`
         : `headline unchanged (${headline.current})`) +
-      ` | stats ${statsWritten ? 'written' : 'unchanged'}`,
+      ` | table ${tableWritten ? 'written' : 'unchanged'} | stats ${statsWritten ? 'written' : 'unchanged'}`,
   );
 }
 

@@ -7,9 +7,10 @@ I run Azure operations for client tenants, land fixes in open-source projects pe
 
 [santhiprakash.com](https://santhiprakash.com) · [LinkedIn](https://linkedin.com/in/santhiprakashb) · [YouTube](https://www.youtube.com/@santhiprakashb) · [connect@santhiprakash.com](mailto:connect@santhiprakash.com)
 
-## 270 fixes landed upstream
+## 288 fixes landed upstream
 
-Merged into other people's projects, counted 10 Dec 2026.
+Merged into other people's projects; these counts last changed 11 Dec 2026.
+GitHub attributes 337 non-merge commits on those projects' default branches.
 
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/panel-lanes.svg" />
@@ -21,19 +22,23 @@ Merged into other people's projects, counted 10 Dec 2026.
   <img src="./assets/panel-agents-m.svg" alt="Coding agents operated: Claude Code, Codex CLI, Cursor, pi, Devin and Grok CLI, with what GitHub can attribute and how many upstream merges state AI assistance." width="100%" />
 </picture>
 
-### Live, per project
+<!-- upstream-projects:start -->
+### Per project, refreshed daily
 
-| Project | Contribution areas | Merged | Submitted |
-|:--|:--|:--:|:--:|
-| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | [![merged](https://img.shields.io/github/issues-search/Emanuele-web04/synara?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/Emanuele-web04/synara/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/Emanuele-web04/synara?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/Emanuele-web04/synara/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | Privacy-first resume builder — forms, schema, a11y | [![merged](https://img.shields.io/github/issues-search/reactive-resume/reactive-resume?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/reactive-resume/reactive-resume/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/reactive-resume/reactive-resume?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/reactive-resume/reactive-resume/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | [![merged](https://img.shields.io/github/issues-search/milind-soni/OpenMausBot?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/milind-soni/OpenMausBot?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/milind-soni/OpenMausBot/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**Remotion**](https://github.com/remotion-dev/remotion) | Programmatic video with React | [![merged](https://img.shields.io/github/issues-search/remotion-dev/remotion?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/remotion-dev/remotion?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**HyperFrames**](https://github.com/heygen-com/hyperframes) | HTML-to-video tooling for agents | [![merged](https://img.shields.io/github/issues-search/heygen-com/hyperframes?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/heygen-com/hyperframes?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/heygen-com/hyperframes/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | [![merged](https://img.shields.io/github/issues-search/oblien/openship?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/oblien/openship/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/oblien/openship?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/oblien/openship/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | [![merged](https://img.shields.io/github/issues-search/marketcalls/openalgo?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/marketcalls/openalgo/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/marketcalls/openalgo?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/marketcalls/openalgo/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | [![merged](https://img.shields.io/github/issues-search/henrygd/beszel?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/henrygd/beszel/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/henrygd/beszel?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/henrygd/beszel/pulls?q=is%3Apr+author%3Asanthiprakash) |
-| [**Prettier**](https://github.com/prettier/prettier) | Opinionated code formatting | [![merged](https://img.shields.io/github/issues-search/prettier/prettier?query=is%3Apr+is%3Amerged+author%3Asanthiprakash&label=merged&color=C2974A)](https://github.com/prettier/prettier/pulls?q=is%3Apr+is%3Amerged+author%3Asanthiprakash) | [![submitted](https://img.shields.io/github/issues-search/prettier/prettier?query=is%3Apr+author%3Asanthiprakash&label=submitted&color=14213D)](https://github.com/prettier/prettier/pulls?q=is%3Apr+author%3Asanthiprakash) |
+Counts come from first-party GitHub pull-request objects and commit history. `Commits` counts non-merge authored commits currently reachable on the default branch; contributor-graph totals can be stale after history rewrites.
+
+| Project | Contribution areas | Merged | Submitted | Commits |
+|:--|:--|:--:|:--:|:--:|
+| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | ![16 merged](https://img.shields.io/badge/merged-16-C2974A) | ![20 submitted](https://img.shields.io/badge/submitted-20-14213D) | ![16 commits](https://img.shields.io/badge/commits-16-35618E) |
+| [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | Privacy-first resume builder — forms, schema, a11y | ![31 merged](https://img.shields.io/badge/merged-31-C2974A) | ![39 submitted](https://img.shields.io/badge/submitted-39-14213D) | ![30 commits](https://img.shields.io/badge/commits-30-35618E) |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | ![42 merged](https://img.shields.io/badge/merged-42-C2974A) | ![51 submitted](https://img.shields.io/badge/submitted-51-14213D) | ![55 commits](https://img.shields.io/badge/commits-55-35618E) |
+| [**Remotion**](https://github.com/remotion-dev/remotion) | Programmatic video with React | ![26 merged](https://img.shields.io/badge/merged-26-C2974A) | ![51 submitted](https://img.shields.io/badge/submitted-51-14213D) | ![26 commits](https://img.shields.io/badge/commits-26-35618E) |
+| [**HyperFrames**](https://github.com/heygen-com/hyperframes) | HTML-to-video tooling for agents | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![21 submitted](https://img.shields.io/badge/submitted-21-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
+| [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | ![20 merged](https://img.shields.io/badge/merged-20-C2974A) | ![37 submitted](https://img.shields.io/badge/submitted-37-14213D) | ![23 commits](https://img.shields.io/badge/commits-23-35618E) |
+| [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![15 submitted](https://img.shields.io/badge/submitted-15-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
+| [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | ![11 merged](https://img.shields.io/badge/merged-11-C2974A) | ![17 submitted](https://img.shields.io/badge/submitted-17-14213D) | ![11 commits](https://img.shields.io/badge/commits-11-35618E) |
+| [**Prettier**](https://github.com/prettier/prettier) | Opinionated code formatting | ![8 merged](https://img.shields.io/badge/merged-8-C2974A) | ![28 submitted](https://img.shields.io/badge/submitted-28-14213D) | ![8 commits](https://img.shields.io/badge/commits-8-35618E) |
+<!-- upstream-projects:end -->
 
 ## Three recent examples
 
