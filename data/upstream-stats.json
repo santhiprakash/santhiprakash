@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 291,
+    "merged": 295,
     "repos": 52,
-    "submitted": 719,
-    "open": 60,
-    "closed_unmerged": 368,
-    "commits": 340,
-    "merge_rate_pct": 40.5,
-    "last_30_days": 61,
+    "submitted": 721,
+    "open": 57,
+    "closed_unmerged": 369,
+    "commits": 344,
+    "merge_rate_pct": 40.9,
+    "last_30_days": 63,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 15
+        "merged": 19
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 171,
+        "merged": 173,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          4
+          6
         ]
       },
       {
@@ -100,14 +100,14 @@
       },
       {
         "language": "Nim",
-        "merged": 10,
+        "merged": 11,
         "by_month": [
           0,
           0,
           0,
           1,
           6,
-          3
+          4
         ]
       },
       {
@@ -126,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 42
+        "merged": 43
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -142,7 +142,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 18
+        "merged": 19
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -158,7 +158,7 @@
       },
       {
         "repo": "nim-lang/Nim",
-        "merged": 10
+        "merged": 11
       },
       {
         "repo": "openclaw/openclaw",
@@ -168,11 +168,11 @@
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 42,
-        "submitted": 51,
+        "merged": 43,
+        "submitted": 52,
         "open": 3,
         "closed_unmerged": 6,
-        "commits": 55,
+        "commits": 56,
         "language": "TypeScript"
       },
       {
@@ -204,11 +204,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 18,
-        "submitted": 22,
+        "merged": 19,
+        "submitted": 23,
         "open": 0,
         "closed_unmerged": 4,
-        "commits": 18,
+        "commits": 19,
         "language": "TypeScript"
       },
       {
@@ -240,11 +240,11 @@
       },
       {
         "repo": "nim-lang/Nim",
-        "merged": 10,
+        "merged": 11,
         "submitted": 15,
-        "open": 2,
+        "open": 1,
         "closed_unmerged": 3,
-        "commits": 10,
+        "commits": 11,
         "language": "Nim"
       },
       {
@@ -437,6 +437,15 @@
         "language": "JavaScript"
       },
       {
+        "repo": "nlohmann/json",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "C++"
+      },
+      {
         "repo": "cri-o/cri-o",
         "merged": 2,
         "submitted": 2,
@@ -530,8 +539,8 @@
         "repo": "envoyproxy/envoy",
         "merged": 1,
         "submitted": 3,
-        "open": 2,
-        "closed_unmerged": 0,
+        "open": 1,
+        "closed_unmerged": 1,
         "commits": 1,
         "language": "C++"
       },
@@ -552,15 +561,6 @@
         "closed_unmerged": 0,
         "commits": 1,
         "language": "Rust"
-      },
-      {
-        "repo": "nlohmann/json",
-        "merged": 1,
-        "submitted": 3,
-        "open": 2,
-        "closed_unmerged": 0,
-        "commits": 1,
-        "language": "C++"
       },
       {
         "repo": "solidjs/solid",
@@ -1124,24 +1124,24 @@
     "latest": [
       {
         "repo": "Emanuele-web04/synara",
-        "number": 2561,
-        "title": "fix(web): stop file chips resolving to multi-line tool output",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2561",
-        "merged_at": "2026-12-11"
+        "number": 2587,
+        "title": "fix(web): resolve the first file URI in a packed file link",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2587",
+        "merged_at": "2026-12-12"
       },
       {
-        "repo": "Emanuele-web04/synara",
-        "number": 2544,
-        "title": "docs(providers): document the turn inactivity host override",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2544",
-        "merged_at": "2026-12-11"
+        "repo": "nim-lang/Nim",
+        "number": 26940,
+        "title": "strutils.rfind: clamp `last` to `s.high` instead of raising IndexDefect",
+        "url": "https://github.com/nim-lang/Nim/pull/26940",
+        "merged_at": "2026-12-12"
       },
       {
         "repo": "nlohmann/json",
-        "number": 6148,
-        "title": "Use the DOM key index for indexable objects in the binary readers",
-        "url": "https://github.com/nlohmann/json/pull/6148",
-        "merged_at": "2026-12-11"
+        "number": 6230,
+        "title": "ci: split the remaining AppVeyor jobs to stay under the 60-minute limit",
+        "url": "https://github.com/nlohmann/json/pull/6230",
+        "merged_at": "2026-12-12"
       }
     ]
   },
