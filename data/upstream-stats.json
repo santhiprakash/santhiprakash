@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 295,
+    "merged": 301,
     "repos": 52,
-    "submitted": 721,
-    "open": 57,
+    "submitted": 730,
+    "open": 60,
     "closed_unmerged": 369,
-    "commits": 344,
-    "merge_rate_pct": 40.9,
-    "last_30_days": 63,
+    "commits": 350,
+    "merge_rate_pct": 41.2,
+    "last_30_days": 69,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 19
+        "merged": 25
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 173,
+        "merged": 177,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          6
+          10
         ]
       },
       {
         "language": "Go",
-        "merged": 40,
+        "merged": 41,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          6
+          7
         ]
       },
       {
@@ -126,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 43
+        "merged": 47
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -168,11 +168,11 @@
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 43,
-        "submitted": 52,
-        "open": 3,
+        "merged": 47,
+        "submitted": 54,
+        "open": 1,
         "closed_unmerged": 6,
-        "commits": 56,
+        "commits": 60,
         "language": "TypeScript"
       },
       {
@@ -196,8 +196,8 @@
       {
         "repo": "oblien/openship",
         "merged": 20,
-        "submitted": 37,
-        "open": 0,
+        "submitted": 38,
+        "open": 1,
         "closed_unmerged": 17,
         "commits": 23,
         "language": "TypeScript"
@@ -205,8 +205,8 @@
       {
         "repo": "Emanuele-web04/synara",
         "merged": 19,
-        "submitted": 23,
-        "open": 0,
+        "submitted": 25,
+        "open": 2,
         "closed_unmerged": 4,
         "commits": 19,
         "language": "TypeScript"
@@ -241,8 +241,8 @@
       {
         "repo": "nim-lang/Nim",
         "merged": 11,
-        "submitted": 15,
-        "open": 1,
+        "submitted": 16,
+        "open": 2,
         "closed_unmerged": 3,
         "commits": 11,
         "language": "Nim"
@@ -293,6 +293,15 @@
         "language": "Go"
       },
       {
+        "repo": "usememos/memos",
+        "merged": 5,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 5,
+        "language": "Go"
+      },
+      {
         "repo": "mautic/mautic",
         "merged": 4,
         "submitted": 7,
@@ -320,15 +329,6 @@
         "language": "JavaScript"
       },
       {
-        "repo": "usememos/memos",
-        "merged": 4,
-        "submitted": 5,
-        "open": 0,
-        "closed_unmerged": 1,
-        "commits": 4,
-        "language": "Go"
-      },
-      {
         "repo": "vitejs/vite",
         "merged": 3,
         "submitted": 17,
@@ -349,8 +349,8 @@
       {
         "repo": "crystal-lang/crystal",
         "merged": 3,
-        "submitted": 6,
-        "open": 1,
+        "submitted": 7,
+        "open": 2,
         "closed_unmerged": 2,
         "commits": 3,
         "language": "Crystal"
@@ -390,6 +390,15 @@
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
+      },
+      {
+        "repo": "nlohmann/json",
+        "merged": 3,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "C++"
       },
       {
         "repo": "paperclipai/paperclip",
@@ -437,19 +446,10 @@
         "language": "JavaScript"
       },
       {
-        "repo": "nlohmann/json",
+        "repo": "cri-o/cri-o",
         "merged": 2,
         "submitted": 3,
         "open": 1,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "C++"
-      },
-      {
-        "repo": "cri-o/cri-o",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
@@ -731,7 +731,7 @@
         "open": 0,
         "closed_unmerged": 5,
         "commits": 0,
-        "language": "TypeScript"
+        "language": "Rust"
       },
       {
         "repo": "crewAIInc/crewAI",
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "Emanuele-web04/synara",
-        "number": 2587,
-        "title": "fix(web): resolve the first file URI in a packed file link",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2587",
-        "merged_at": "2026-12-12"
+        "repo": "milind-soni/OpenMausBot",
+        "number": 9603,
+        "title": "fix(server): handle text-only OpenRouter image turns",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/9603",
+        "merged_at": "2026-12-13"
       },
       {
-        "repo": "nim-lang/Nim",
-        "number": 26940,
-        "title": "strutils.rfind: clamp `last` to `s.high` instead of raising IndexDefect",
-        "url": "https://github.com/nim-lang/Nim/pull/26940",
-        "merged_at": "2026-12-12"
+        "repo": "milind-soni/OpenMausBot",
+        "number": 9568,
+        "title": "fix(openai-compat): keep the instance's localConcurrency when the config is decoded",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/9568",
+        "merged_at": "2026-12-13"
       },
       {
-        "repo": "nlohmann/json",
-        "number": 6230,
-        "title": "ci: split the remaining AppVeyor jobs to stay under the 60-minute limit",
-        "url": "https://github.com/nlohmann/json/pull/6230",
-        "merged_at": "2026-12-12"
+        "repo": "usememos/memos",
+        "number": 6743,
+        "title": "fix(web): treat entity-escaped whitespace as empty editor content",
+        "url": "https://github.com/usememos/memos/pull/6743",
+        "merged_at": "2026-12-13"
       }
     ]
   },
