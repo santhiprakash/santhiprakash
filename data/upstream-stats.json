@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 301,
+    "merged": 305,
     "repos": 52,
-    "submitted": 730,
-    "open": 60,
+    "submitted": 737,
+    "open": 63,
     "closed_unmerged": 369,
-    "commits": 350,
-    "merge_rate_pct": 41.2,
-    "last_30_days": 69,
+    "commits": 354,
+    "merge_rate_pct": 41.4,
+    "last_30_days": 72,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 25
+        "merged": 29
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 177,
+        "merged": 180,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          10
+          13
         ]
       },
       {
@@ -138,11 +138,11 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 20
+        "merged": 21
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 19
+        "merged": 21
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -169,8 +169,8 @@
       {
         "repo": "milind-soni/OpenMausBot",
         "merged": 47,
-        "submitted": 54,
-        "open": 1,
+        "submitted": 56,
+        "open": 3,
         "closed_unmerged": 6,
         "commits": 60,
         "language": "TypeScript"
@@ -195,20 +195,20 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 20,
-        "submitted": 38,
+        "merged": 21,
+        "submitted": 39,
         "open": 1,
         "closed_unmerged": 17,
-        "commits": 23,
+        "commits": 24,
         "language": "TypeScript"
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 19,
-        "submitted": 25,
-        "open": 2,
+        "merged": 21,
+        "submitted": 26,
+        "open": 1,
         "closed_unmerged": 4,
-        "commits": 19,
+        "commits": 21,
         "language": "TypeScript"
       },
       {
@@ -295,8 +295,8 @@
       {
         "repo": "usememos/memos",
         "merged": 5,
-        "submitted": 6,
-        "open": 0,
+        "submitted": 7,
+        "open": 1,
         "closed_unmerged": 1,
         "commits": 5,
         "language": "Go"
@@ -311,6 +311,15 @@
         "language": "PHP"
       },
       {
+        "repo": "addyosmani/agent-skills",
+        "merged": 4,
+        "submitted": 6,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 6,
+        "language": "JavaScript"
+      },
+      {
         "repo": "koalaman/shellcheck",
         "merged": 4,
         "submitted": 6,
@@ -318,15 +327,6 @@
         "closed_unmerged": 0,
         "commits": 5,
         "language": "Haskell"
-      },
-      {
-        "repo": "addyosmani/agent-skills",
-        "merged": 4,
-        "submitted": 5,
-        "open": 0,
-        "closed_unmerged": 1,
-        "commits": 6,
-        "language": "JavaScript"
       },
       {
         "repo": "vitejs/vite",
@@ -390,6 +390,15 @@
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
+      },
+      {
+        "repo": "lldpd/lldpd",
+        "merged": 3,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "C"
       },
       {
         "repo": "nlohmann/json",
@@ -462,15 +471,6 @@
         "closed_unmerged": 0,
         "commits": 2,
         "language": "Go"
-      },
-      {
-        "repo": "lldpd/lldpd",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "C"
       },
       {
         "repo": "navidrome/navidrome",
@@ -1123,24 +1123,24 @@
     ],
     "latest": [
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 9603,
-        "title": "fix(server): handle text-only OpenRouter image turns",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/9603",
+        "repo": "lldpd/lldpd",
+        "number": 840,
+        "title": "daemon: recognise Open vSwitch bridges",
+        "url": "https://github.com/lldpd/lldpd/pull/840",
+        "merged_at": "2026-12-14"
+      },
+      {
+        "repo": "oblien/openship",
+        "number": 2034,
+        "title": "fix(compose): preserve combined volume mount modes",
+        "url": "https://github.com/oblien/openship/pull/2034",
         "merged_at": "2026-12-13"
       },
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 9568,
-        "title": "fix(openai-compat): keep the instance's localConcurrency when the config is decoded",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/9568",
-        "merged_at": "2026-12-13"
-      },
-      {
-        "repo": "usememos/memos",
-        "number": 6743,
-        "title": "fix(web): treat entity-escaped whitespace as empty editor content",
-        "url": "https://github.com/usememos/memos/pull/6743",
+        "repo": "Emanuele-web04/synara",
+        "number": 2651,
+        "title": "fix(server): publish the Codex continuation lock atomically",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2651",
         "merged_at": "2026-12-13"
       }
     ]
