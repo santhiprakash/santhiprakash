@@ -7,13 +7,13 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 317,
+    "merged": 320,
     "repos": 52,
-    "submitted": 746,
-    "open": 58,
+    "submitted": 748,
+    "open": 57,
     "closed_unmerged": 371,
-    "commits": 366,
-    "merge_rate_pct": 42.5,
+    "commits": 369,
+    "merge_rate_pct": 42.8,
     "last_30_days": 82,
     "months": [
       "2026-07",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 41
+        "merged": 44
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 186,
+        "merged": 188,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          19
+          21
         ]
       },
       {
         "language": "Go",
-        "merged": 46,
+        "merged": 47,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          12
+          13
         ]
       },
       {
@@ -126,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 50
+        "merged": 51
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -142,7 +142,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 22
+        "merged": 23
       },
       {
         "repo": "henrygd/beszel",
@@ -168,11 +168,11 @@
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 50,
+        "merged": 51,
         "submitted": 58,
-        "open": 2,
+        "open": 1,
         "closed_unmerged": 6,
-        "commits": 63,
+        "commits": 64,
         "language": "TypeScript"
       },
       {
@@ -204,18 +204,18 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 22,
+        "merged": 23,
         "submitted": 27,
-        "open": 1,
+        "open": 0,
         "closed_unmerged": 4,
-        "commits": 22,
+        "commits": 23,
         "language": "TypeScript"
       },
       {
         "repo": "henrygd/beszel",
         "merged": 14,
-        "submitted": 18,
-        "open": 0,
+        "submitted": 19,
+        "open": 1,
         "closed_unmerged": 4,
         "commits": 14,
         "language": "Go"
@@ -267,11 +267,11 @@
       },
       {
         "repo": "usememos/memos",
-        "merged": 7,
+        "merged": 8,
         "submitted": 9,
-        "open": 1,
+        "open": 0,
         "closed_unmerged": 1,
-        "commits": 7,
+        "commits": 8,
         "language": "Go"
       },
       {
@@ -509,6 +509,15 @@
         "language": "Python"
       },
       {
+        "repo": "VictoriaMetrics/VictoriaMetrics",
+        "merged": 1,
+        "submitted": 4,
+        "open": 1,
+        "closed_unmerged": 2,
+        "commits": 1,
+        "language": "Go"
+      },
+      {
         "repo": "argoproj/argo-workflows",
         "merged": 1,
         "submitted": 3,
@@ -570,15 +579,6 @@
         "closed_unmerged": 2,
         "commits": 1,
         "language": "TypeScript"
-      },
-      {
-        "repo": "VictoriaMetrics/VictoriaMetrics",
-        "merged": 1,
-        "submitted": 3,
-        "open": 0,
-        "closed_unmerged": 2,
-        "commits": 1,
-        "language": "Go"
       },
       {
         "repo": "HoneyTyagii/archify",
@@ -1123,24 +1123,24 @@
     ],
     "latest": [
       {
+        "repo": "usememos/memos",
+        "number": 6762,
+        "title": "fix(web): format the resource stats age in the app's locale",
+        "url": "https://github.com/usememos/memos/pull/6762",
+        "merged_at": "2026-12-16"
+      },
+      {
         "repo": "milind-soni/OpenMausBot",
-        "number": 9732,
-        "title": "fix(server): bound routine-script calls by their own timeoutMs, and keep call diagnostics on hard timeout",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/9732",
-        "merged_at": "2026-12-15"
+        "number": 9835,
+        "title": "fix(claude): list the signed-in account's models in the picker",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/9835",
+        "merged_at": "2026-12-16"
       },
       {
-        "repo": "henrygd/beszel",
-        "number": 3017,
-        "title": "fix(agent): drop invalid XML bytes from ioreg battery output",
-        "url": "https://github.com/henrygd/beszel/pull/3017",
-        "merged_at": "2026-12-15"
-      },
-      {
-        "repo": "henrygd/beszel",
-        "number": 2659,
-        "title": "fix(agent): close wedged WebSocket when inbound liveness lapses",
-        "url": "https://github.com/henrygd/beszel/pull/2659",
+        "repo": "Emanuele-web04/synara",
+        "number": 2719,
+        "title": "docs(provider): add the omitted omp provider to the provider architecture inventory",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2719",
         "merged_at": "2026-12-15"
       }
     ]

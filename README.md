@@ -7,10 +7,10 @@ I run Azure operations for client tenants, land fixes in open-source projects pe
 
 [santhiprakash.com](https://santhiprakash.com) · [LinkedIn](https://linkedin.com/in/santhiprakashb) · [YouTube](https://www.youtube.com/@santhiprakashb) · [connect@santhiprakash.com](mailto:connect@santhiprakash.com)
 
-## 317 fixes landed upstream
+## 320 fixes landed upstream
 
 Merged into other people's projects; these counts last changed 16 Dec 2026.
-GitHub attributes 366 non-merge commits on those projects' default branches.
+GitHub attributes 369 non-merge commits on those projects' default branches.
 
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/panel-lanes.svg" />
@@ -29,14 +29,14 @@ Counts come from first-party GitHub pull-request objects and commit history. `Co
 
 | Project | Contribution areas | Merged | Submitted | Commits |
 |:--|:--|:--:|:--:|:--:|
-| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | ![22 merged](https://img.shields.io/badge/merged-22-C2974A) | ![27 submitted](https://img.shields.io/badge/submitted-27-14213D) | ![22 commits](https://img.shields.io/badge/commits-22-35618E) |
+| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | ![23 merged](https://img.shields.io/badge/merged-23-C2974A) | ![27 submitted](https://img.shields.io/badge/submitted-27-14213D) | ![23 commits](https://img.shields.io/badge/commits-23-35618E) |
 | [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | Privacy-first resume builder — forms, schema, a11y | ![31 merged](https://img.shields.io/badge/merged-31-C2974A) | ![39 submitted](https://img.shields.io/badge/submitted-39-14213D) | ![30 commits](https://img.shields.io/badge/commits-30-35618E) |
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | ![50 merged](https://img.shields.io/badge/merged-50-C2974A) | ![58 submitted](https://img.shields.io/badge/submitted-58-14213D) | ![63 commits](https://img.shields.io/badge/commits-63-35618E) |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | ![51 merged](https://img.shields.io/badge/merged-51-C2974A) | ![58 submitted](https://img.shields.io/badge/submitted-58-14213D) | ![64 commits](https://img.shields.io/badge/commits-64-35618E) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | Programmatic video with React | ![26 merged](https://img.shields.io/badge/merged-26-C2974A) | ![51 submitted](https://img.shields.io/badge/submitted-51-14213D) | ![26 commits](https://img.shields.io/badge/commits-26-35618E) |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) | HTML-to-video tooling for agents | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![21 submitted](https://img.shields.io/badge/submitted-21-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
 | [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | ![23 merged](https://img.shields.io/badge/merged-23-C2974A) | ![41 submitted](https://img.shields.io/badge/submitted-41-14213D) | ![26 commits](https://img.shields.io/badge/commits-26-35618E) |
 | [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![16 submitted](https://img.shields.io/badge/submitted-16-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
-| [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | ![14 merged](https://img.shields.io/badge/merged-14-C2974A) | ![18 submitted](https://img.shields.io/badge/submitted-18-14213D) | ![14 commits](https://img.shields.io/badge/commits-14-35618E) |
+| [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | ![14 merged](https://img.shields.io/badge/merged-14-C2974A) | ![19 submitted](https://img.shields.io/badge/submitted-19-14213D) | ![14 commits](https://img.shields.io/badge/commits-14-35618E) |
 | [**Prettier**](https://github.com/prettier/prettier) | Opinionated code formatting | ![8 merged](https://img.shields.io/badge/merged-8-C2974A) | ![28 submitted](https://img.shields.io/badge/submitted-28-14213D) | ![8 commits](https://img.shields.io/badge/commits-8-35618E) |
 <!-- upstream-projects:end -->
 
