@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 320,
+    "merged": 323,
     "repos": 52,
-    "submitted": 748,
-    "open": 57,
-    "closed_unmerged": 371,
-    "commits": 369,
-    "merge_rate_pct": 42.8,
-    "last_30_days": 82,
+    "submitted": 751,
+    "open": 55,
+    "closed_unmerged": 373,
+    "commits": 372,
+    "merge_rate_pct": 43,
+    "last_30_days": 81,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 44
+        "merged": 47
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 188,
+        "merged": 190,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          21
+          23
         ]
       },
       {
         "language": "Go",
-        "merged": 47,
+        "merged": 48,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          13
+          14
         ]
       },
       {
@@ -138,11 +138,11 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 23
+        "merged": 24
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 23
+        "merged": 24
       },
       {
         "repo": "henrygd/beszel",
@@ -169,8 +169,8 @@
       {
         "repo": "milind-soni/OpenMausBot",
         "merged": 51,
-        "submitted": 58,
-        "open": 1,
+        "submitted": 59,
+        "open": 2,
         "closed_unmerged": 6,
         "commits": 64,
         "language": "TypeScript"
@@ -195,20 +195,20 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 23,
+        "merged": 24,
         "submitted": 41,
-        "open": 1,
+        "open": 0,
         "closed_unmerged": 17,
-        "commits": 26,
+        "commits": 27,
         "language": "TypeScript"
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 23,
-        "submitted": 27,
-        "open": 0,
+        "merged": 24,
+        "submitted": 29,
+        "open": 1,
         "closed_unmerged": 4,
-        "commits": 23,
+        "commits": 24,
         "language": "TypeScript"
       },
       {
@@ -296,8 +296,8 @@
         "repo": "unstablebuild/rune",
         "merged": 5,
         "submitted": 8,
-        "open": 1,
-        "closed_unmerged": 2,
+        "open": 0,
+        "closed_unmerged": 3,
         "commits": 5,
         "language": "Go"
       },
@@ -464,6 +464,15 @@
         "language": "Go"
       },
       {
+        "repo": "dexidp/dex",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Go"
+      },
+      {
         "repo": "goreleaser/goreleaser",
         "merged": 2,
         "submitted": 2,
@@ -512,8 +521,8 @@
         "repo": "VictoriaMetrics/VictoriaMetrics",
         "merged": 1,
         "submitted": 4,
-        "open": 1,
-        "closed_unmerged": 2,
+        "open": 0,
+        "closed_unmerged": 3,
         "commits": 1,
         "language": "Go"
       },
@@ -532,15 +541,6 @@
         "submitted": 3,
         "open": 0,
         "closed_unmerged": 2,
-        "commits": 1,
-        "language": "Go"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 1,
-        "submitted": 3,
-        "open": 2,
-        "closed_unmerged": 0,
         "commits": 1,
         "language": "Go"
       },
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "usememos/memos",
-        "number": 6762,
-        "title": "fix(web): format the resource stats age in the app's locale",
-        "url": "https://github.com/usememos/memos/pull/6762",
+        "repo": "dexidp/dex",
+        "number": 5273,
+        "title": "fix(server): omit at_hash from access tokens",
+        "url": "https://github.com/dexidp/dex/pull/5273",
         "merged_at": "2026-12-16"
       },
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 9835,
-        "title": "fix(claude): list the signed-in account's models in the picker",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/9835",
+        "repo": "oblien/openship",
+        "number": 2085,
+        "title": "fix(backups): keep each deleted service's backups in its own retention group",
+        "url": "https://github.com/oblien/openship/pull/2085",
         "merged_at": "2026-12-16"
       },
       {
         "repo": "Emanuele-web04/synara",
-        "number": 2719,
-        "title": "docs(provider): add the omitted omp provider to the provider architecture inventory",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2719",
-        "merged_at": "2026-12-15"
+        "number": 2742,
+        "title": "fix(server): reject attachment relative paths that traverse above the attachments directory",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2742",
+        "merged_at": "2026-12-16"
       }
     ]
   },
