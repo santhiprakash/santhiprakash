@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 326,
+    "merged": 331,
     "repos": 52,
-    "submitted": 759,
-    "open": 57,
-    "closed_unmerged": 376,
-    "commits": 375,
-    "merge_rate_pct": 43,
-    "last_30_days": 79,
+    "submitted": 768,
+    "open": 60,
+    "closed_unmerged": 377,
+    "commits": 380,
+    "merge_rate_pct": 43.1,
+    "last_30_days": 81,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 50
+        "merged": 55
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 193,
+        "merged": 196,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          26
+          29
         ]
       },
       {
         "language": "Go",
-        "merged": 48,
+        "merged": 50,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          14
+          16
         ]
       },
       {
@@ -133,15 +133,15 @@
         "merged": 34
       },
       {
+        "repo": "Emanuele-web04/synara",
+        "merged": 27
+      },
+      {
         "repo": "remotion-dev/remotion",
         "merged": 26
       },
       {
         "repo": "oblien/openship",
-        "merged": 24
-      },
-      {
-        "repo": "Emanuele-web04/synara",
         "merged": 24
       },
       {
@@ -161,27 +161,36 @@
         "merged": 12
       },
       {
-        "repo": "openclaw/openclaw",
-        "merged": 9
+        "repo": "usememos/memos",
+        "merged": 10
       }
     ],
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
         "merged": 51,
-        "submitted": 61,
+        "submitted": 62,
         "open": 3,
-        "closed_unmerged": 7,
+        "closed_unmerged": 8,
         "commits": 64,
         "language": "TypeScript"
       },
       {
         "repo": "reactive-resume/reactive-resume",
         "merged": 34,
-        "submitted": 41,
-        "open": 1,
+        "submitted": 43,
+        "open": 3,
         "closed_unmerged": 6,
         "commits": 33,
+        "language": "TypeScript"
+      },
+      {
+        "repo": "Emanuele-web04/synara",
+        "merged": 27,
+        "submitted": 32,
+        "open": 1,
+        "closed_unmerged": 4,
+        "commits": 27,
         "language": "TypeScript"
       },
       {
@@ -200,15 +209,6 @@
         "open": 0,
         "closed_unmerged": 17,
         "commits": 27,
-        "language": "TypeScript"
-      },
-      {
-        "repo": "Emanuele-web04/synara",
-        "merged": 24,
-        "submitted": 31,
-        "open": 3,
-        "closed_unmerged": 4,
-        "commits": 24,
         "language": "TypeScript"
       },
       {
@@ -248,6 +248,15 @@
         "language": "Python"
       },
       {
+        "repo": "usememos/memos",
+        "merged": 10,
+        "submitted": 12,
+        "open": 1,
+        "closed_unmerged": 1,
+        "commits": 10,
+        "language": "Go"
+      },
+      {
         "repo": "openclaw/openclaw",
         "merged": 9,
         "submitted": 35,
@@ -264,15 +273,6 @@
         "closed_unmerged": 20,
         "commits": 8,
         "language": "JavaScript"
-      },
-      {
-        "repo": "usememos/memos",
-        "merged": 8,
-        "submitted": 9,
-        "open": 0,
-        "closed_unmerged": 1,
-        "commits": 8,
-        "language": "Go"
       },
       {
         "repo": "risa-labs-inc/BossConsole",
@@ -473,6 +473,24 @@
         "language": "Go"
       },
       {
+        "repo": "nicolargo/glances",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Python"
+      },
+      {
+        "repo": "prometheus-operator/prometheus-operator",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Go"
+      },
+      {
         "repo": "goreleaser/goreleaser",
         "merged": 2,
         "submitted": 2,
@@ -483,24 +501,6 @@
       },
       {
         "repo": "navidrome/navidrome",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "Go"
-      },
-      {
-        "repo": "nicolargo/glances",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "Python"
-      },
-      {
-        "repo": "prometheus-operator/prometheus-operator",
         "merged": 2,
         "submitted": 2,
         "open": 0,
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4124,
-        "title": "fix(i18n): correct the Links label in the Greek and Korean catalogs",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4124",
-        "merged_at": "2026-12-17"
+        "repo": "usememos/memos",
+        "number": 6815,
+        "title": "fix(filter): match content.contains against markdown-escaped text",
+        "url": "https://github.com/usememos/memos/pull/6815",
+        "merged_at": "2026-12-19"
       },
       {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4036,
-        "title": "fix(career): swap retired OpenAI voice models for supported ids",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4036",
-        "merged_at": "2026-12-17"
+        "repo": "Emanuele-web04/synara",
+        "number": 2755,
+        "title": "docs(runtime-modes): state the enforced auto-mode CLI minimums",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2755",
+        "merged_at": "2026-12-18"
       },
       {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4045,
-        "title": "fix(web): report a failed clipboard write in the saved-answer library",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4045",
-        "merged_at": "2026-12-17"
+        "repo": "Emanuele-web04/synara",
+        "number": 2748,
+        "title": "docs(ci): describe the current lane/aggregator CI shape",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2748",
+        "merged_at": "2026-12-18"
       }
     ]
   },
