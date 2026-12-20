@@ -7,12 +7,12 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 331,
+    "merged": 334,
     "repos": 52,
-    "submitted": 768,
-    "open": 60,
+    "submitted": 775,
+    "open": 64,
     "closed_unmerged": 377,
-    "commits": 380,
+    "commits": 382,
     "merge_rate_pct": 43.1,
     "last_30_days": 81,
     "months": [
@@ -46,7 +46,7 @@
       },
       {
         "month": "2026-12",
-        "merged": 55
+        "merged": 58
       }
     ],
     "by_language": [
@@ -64,38 +64,38 @@
       },
       {
         "language": "Go",
-        "merged": 50,
+        "merged": 51,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          16
+          17
         ]
       },
       {
         "language": "Python",
-        "merged": 23,
+        "merged": 24,
         "by_month": [
           7,
           5,
           1,
           3,
           6,
-          1
+          2
         ]
       },
       {
         "language": "JavaScript",
-        "merged": 19,
+        "merged": 20,
         "by_month": [
           3,
           5,
           5,
           3,
           3,
-          0
+          1
         ]
       },
       {
@@ -187,8 +187,8 @@
       {
         "repo": "Emanuele-web04/synara",
         "merged": 27,
-        "submitted": 32,
-        "open": 1,
+        "submitted": 34,
+        "open": 3,
         "closed_unmerged": 4,
         "commits": 27,
         "language": "TypeScript"
@@ -250,8 +250,8 @@
       {
         "repo": "usememos/memos",
         "merged": 10,
-        "submitted": 12,
-        "open": 1,
+        "submitted": 13,
+        "open": 2,
         "closed_unmerged": 1,
         "commits": 10,
         "language": "Go"
@@ -284,6 +284,15 @@
         "language": "Kotlin"
       },
       {
+        "repo": "addyosmani/agent-skills",
+        "merged": 5,
+        "submitted": 8,
+        "open": 2,
+        "closed_unmerged": 1,
+        "commits": 7,
+        "language": "JavaScript"
+      },
+      {
         "repo": "prometheus/docs",
         "merged": 5,
         "submitted": 8,
@@ -302,15 +311,6 @@
         "language": "Go"
       },
       {
-        "repo": "addyosmani/agent-skills",
-        "merged": 4,
-        "submitted": 7,
-        "open": 2,
-        "closed_unmerged": 1,
-        "commits": 6,
-        "language": "JavaScript"
-      },
-      {
         "repo": "mautic/mautic",
         "merged": 4,
         "submitted": 7,
@@ -327,6 +327,15 @@
         "closed_unmerged": 0,
         "commits": 5,
         "language": "Haskell"
+      },
+      {
+        "repo": "saltstack/salt",
+        "merged": 4,
+        "submitted": 5,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Python"
       },
       {
         "repo": "vitejs/vite",
@@ -365,15 +374,6 @@
         "language": "Go"
       },
       {
-        "repo": "saltstack/salt",
-        "merged": 3,
-        "submitted": 5,
-        "open": 2,
-        "closed_unmerged": 0,
-        "commits": 1,
-        "language": "Python"
-      },
-      {
         "repo": "TarunTomar122/better-voice",
         "merged": 3,
         "submitted": 5,
@@ -387,6 +387,15 @@
         "merged": 3,
         "submitted": 4,
         "open": 1,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "Go"
+      },
+      {
+        "repo": "goreleaser/goreleaser",
+        "merged": 3,
+        "submitted": 3,
+        "open": 0,
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
@@ -466,8 +475,8 @@
       {
         "repo": "dexidp/dex",
         "merged": 2,
-        "submitted": 3,
-        "open": 1,
+        "submitted": 4,
+        "open": 2,
         "closed_unmerged": 0,
         "commits": 2,
         "language": "Go"
@@ -486,15 +495,6 @@
         "merged": 2,
         "submitted": 3,
         "open": 1,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "Go"
-      },
-      {
-        "repo": "goreleaser/goreleaser",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
         "closed_unmerged": 0,
         "commits": 2,
         "language": "Go"
@@ -581,21 +581,21 @@
         "language": "TypeScript"
       },
       {
+        "repo": "ConardLi/garden-skills",
+        "merged": 1,
+        "submitted": 2,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "JavaScript"
+      },
+      {
         "repo": "HoneyTyagii/archify",
         "merged": 1,
         "submitted": 2,
         "open": 0,
         "closed_unmerged": 1,
         "commits": 0,
-        "language": "JavaScript"
-      },
-      {
-        "repo": "ConardLi/garden-skills",
-        "merged": 1,
-        "submitted": 1,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 1,
         "language": "JavaScript"
       },
       {
@@ -1123,30 +1123,30 @@
     ],
     "latest": [
       {
-        "repo": "usememos/memos",
-        "number": 6815,
-        "title": "fix(filter): match content.contains against markdown-escaped text",
-        "url": "https://github.com/usememos/memos/pull/6815",
+        "repo": "saltstack/salt",
+        "number": 71066,
+        "title": "Retrieve publish-task and connect-future exceptions so they don't die at GC",
+        "url": "https://github.com/saltstack/salt/pull/71066",
         "merged_at": "2026-12-19"
       },
       {
-        "repo": "Emanuele-web04/synara",
-        "number": 2755,
-        "title": "docs(runtime-modes): state the enforced auto-mode CLI minimums",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2755",
-        "merged_at": "2026-12-18"
+        "repo": "goreleaser/goreleaser",
+        "number": 7421,
+        "title": "chore(deps): update Go to 1.27.5",
+        "url": "https://github.com/goreleaser/goreleaser/pull/7421",
+        "merged_at": "2026-12-19"
       },
       {
-        "repo": "Emanuele-web04/synara",
-        "number": 2748,
-        "title": "docs(ci): describe the current lane/aggregator CI shape",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2748",
-        "merged_at": "2026-12-18"
+        "repo": "addyosmani/agent-skills",
+        "number": 860,
+        "title": "docs(skills): use placeholders in the constraint template and fix a cross-reference",
+        "url": "https://github.com/addyosmani/agent-skills/pull/860",
+        "merged_at": "2026-12-19"
       }
     ]
   },
   "ai_disclosure": {
-    "states_assistance": 76,
+    "states_assistance": 77,
     "named_tool": {
       "Cursor": 7,
       "Grok": 2,
