@@ -7,13 +7,13 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 334,
+    "merged": 338,
     "repos": 52,
-    "submitted": 775,
-    "open": 64,
+    "submitted": 777,
+    "open": 62,
     "closed_unmerged": 377,
-    "commits": 382,
-    "merge_rate_pct": 43.1,
+    "commits": 386,
+    "merge_rate_pct": 43.5,
     "last_30_days": 81,
     "months": [
       "2026-07",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 58
+        "merged": 62
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 196,
+        "merged": 199,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          29
+          32
         ]
       },
       {
@@ -76,14 +76,14 @@
       },
       {
         "language": "Python",
-        "merged": 24,
+        "merged": 25,
         "by_month": [
           7,
           5,
           1,
           3,
           6,
-          2
+          3
         ]
       },
       {
@@ -134,7 +134,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 27
+        "merged": 30
       },
       {
         "repo": "remotion-dev/remotion",
@@ -186,11 +186,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 27,
-        "submitted": 34,
-        "open": 3,
+        "merged": 30,
+        "submitted": 35,
+        "open": 1,
         "closed_unmerged": 4,
-        "commits": 27,
+        "commits": 30,
         "language": "TypeScript"
       },
       {
@@ -205,8 +205,8 @@
       {
         "repo": "oblien/openship",
         "merged": 24,
-        "submitted": 41,
-        "open": 0,
+        "submitted": 42,
+        "open": 1,
         "closed_unmerged": 17,
         "commits": 27,
         "language": "TypeScript"
@@ -410,6 +410,15 @@
         "language": "C"
       },
       {
+        "repo": "nicolargo/glances",
+        "merged": 3,
+        "submitted": 3,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "Python"
+      },
+      {
         "repo": "nlohmann/json",
         "merged": 3,
         "submitted": 3,
@@ -480,15 +489,6 @@
         "closed_unmerged": 0,
         "commits": 2,
         "language": "Go"
-      },
-      {
-        "repo": "nicolargo/glances",
-        "merged": 2,
-        "submitted": 3,
-        "open": 1,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "Python"
       },
       {
         "repo": "prometheus-operator/prometheus-operator",
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "saltstack/salt",
-        "number": 71066,
-        "title": "Retrieve publish-task and connect-future exceptions so they don't die at GC",
-        "url": "https://github.com/saltstack/salt/pull/71066",
-        "merged_at": "2026-12-19"
+        "repo": "nicolargo/glances",
+        "number": 3944,
+        "title": "fix(gpu): use system RAM denominator for v3d memory",
+        "url": "https://github.com/nicolargo/glances/pull/3944",
+        "merged_at": "2026-12-20"
       },
       {
-        "repo": "goreleaser/goreleaser",
-        "number": 7421,
-        "title": "chore(deps): update Go to 1.27.5",
-        "url": "https://github.com/goreleaser/goreleaser/pull/7421",
-        "merged_at": "2026-12-19"
+        "repo": "Emanuele-web04/synara",
+        "number": 2765,
+        "title": "fix(server): record a real event-loop stall instead of dropping it",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2765",
+        "merged_at": "2026-12-20"
       },
       {
-        "repo": "addyosmani/agent-skills",
-        "number": 860,
-        "title": "docs(skills): use placeholders in the constraint template and fix a cross-reference",
-        "url": "https://github.com/addyosmani/agent-skills/pull/860",
-        "merged_at": "2026-12-19"
+        "repo": "Emanuele-web04/synara",
+        "number": 2770,
+        "title": "docs(connectors): state that Antigravity receives connectors",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2770",
+        "merged_at": "2026-12-20"
       }
     ]
   },
