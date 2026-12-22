@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 338,
+    "merged": 341,
     "repos": 52,
-    "submitted": 777,
-    "open": 62,
-    "closed_unmerged": 377,
-    "commits": 386,
-    "merge_rate_pct": 43.5,
-    "last_30_days": 81,
+    "submitted": 780,
+    "open": 61,
+    "closed_unmerged": 378,
+    "commits": 389,
+    "merge_rate_pct": 43.7,
+    "last_30_days": 84,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 62
+        "merged": 65
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 199,
+        "merged": 200,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          32
+          33
         ]
       },
       {
         "language": "Go",
-        "merged": 51,
+        "merged": 53,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          17
+          19
         ]
       },
       {
@@ -134,7 +134,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 30
+        "merged": 31
       },
       {
         "repo": "remotion-dev/remotion",
@@ -162,7 +162,7 @@
       },
       {
         "repo": "usememos/memos",
-        "merged": 10
+        "merged": 11
       }
     ],
     "projects": [
@@ -186,11 +186,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 30,
-        "submitted": 35,
-        "open": 1,
+        "merged": 31,
+        "submitted": 37,
+        "open": 2,
         "closed_unmerged": 4,
-        "commits": 30,
+        "commits": 31,
         "language": "TypeScript"
       },
       {
@@ -249,11 +249,11 @@
       },
       {
         "repo": "usememos/memos",
-        "merged": 10,
+        "merged": 11,
         "submitted": 13,
-        "open": 2,
+        "open": 1,
         "closed_unmerged": 1,
-        "commits": 10,
+        "commits": 11,
         "language": "Go"
       },
       {
@@ -383,6 +383,15 @@
         "language": "Swift"
       },
       {
+        "repo": "dexidp/dex",
+        "merged": 3,
+        "submitted": 4,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 3,
+        "language": "Go"
+      },
+      {
         "repo": "fleetdm/fleet",
         "merged": 3,
         "submitted": 4,
@@ -390,6 +399,15 @@
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
+      },
+      {
+        "repo": "nicolargo/glances",
+        "merged": 3,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 1,
+        "commits": 3,
+        "language": "Python"
       },
       {
         "repo": "goreleaser/goreleaser",
@@ -408,15 +426,6 @@
         "closed_unmerged": 0,
         "commits": 3,
         "language": "C"
-      },
-      {
-        "repo": "nicolargo/glances",
-        "merged": 3,
-        "submitted": 3,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 3,
-        "language": "Python"
       },
       {
         "repo": "nlohmann/json",
@@ -479,15 +488,6 @@
         "open": 2,
         "closed_unmerged": 0,
         "commits": 3,
-        "language": "Go"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 2,
-        "submitted": 4,
-        "open": 2,
-        "closed_unmerged": 0,
-        "commits": 2,
         "language": "Go"
       },
       {
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "nicolargo/glances",
-        "number": 3944,
-        "title": "fix(gpu): use system RAM denominator for v3d memory",
-        "url": "https://github.com/nicolargo/glances/pull/3944",
-        "merged_at": "2026-12-20"
+        "repo": "usememos/memos",
+        "number": 6823,
+        "title": "fix(server): charge batch instance settings their item count",
+        "url": "https://github.com/usememos/memos/pull/6823",
+        "merged_at": "2026-12-21"
       },
       {
         "repo": "Emanuele-web04/synara",
-        "number": 2765,
-        "title": "fix(server): record a real event-loop stall instead of dropping it",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2765",
-        "merged_at": "2026-12-20"
+        "number": 2778,
+        "title": "docs(transport): list the real WS-compatibility error codes",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2778",
+        "merged_at": "2026-12-21"
       },
       {
-        "repo": "Emanuele-web04/synara",
-        "number": 2770,
-        "title": "docs(connectors): state that Antigravity receives connectors",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2770",
-        "merged_at": "2026-12-20"
+        "repo": "dexidp/dex",
+        "number": 5256,
+        "title": "fix(api): let UpdateClient clear list fields and logo URL",
+        "url": "https://github.com/dexidp/dex/pull/5256",
+        "merged_at": "2026-12-21"
       }
     ]
   },
