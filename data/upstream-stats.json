@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 345,
+    "merged": 353,
     "repos": 54,
-    "submitted": 784,
-    "open": 61,
-    "closed_unmerged": 378,
-    "commits": 393,
-    "merge_rate_pct": 44,
-    "last_30_days": 88,
+    "submitted": 787,
+    "open": 54,
+    "closed_unmerged": 380,
+    "commits": 402,
+    "merge_rate_pct": 44.9,
+    "last_30_days": 94,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,44 +46,44 @@
       },
       {
         "month": "2026-12",
-        "merged": 69
+        "merged": 77
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 201,
+        "merged": 206,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          34
+          39
         ]
       },
       {
         "language": "Go",
-        "merged": 54,
+        "merged": 55,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          20
+          21
         ]
       },
       {
         "language": "Python",
-        "merged": 26,
+        "merged": 27,
         "by_month": [
           7,
           5,
           1,
           3,
           6,
-          4
+          5
         ]
       },
       {
@@ -100,14 +100,14 @@
       },
       {
         "language": "Nim",
-        "merged": 12,
+        "merged": 13,
         "by_month": [
           0,
           0,
           0,
           1,
           6,
-          5
+          6
         ]
       },
       {
@@ -126,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 52
+        "merged": 54
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -134,7 +134,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 31
+        "merged": 34
       },
       {
         "repo": "remotion-dev/remotion",
@@ -149,11 +149,11 @@
         "merged": 14
       },
       {
-        "repo": "heygen-com/hyperframes",
-        "merged": 12
+        "repo": "nim-lang/Nim",
+        "merged": 13
       },
       {
-        "repo": "nim-lang/Nim",
+        "repo": "heygen-com/hyperframes",
         "merged": 12
       },
       {
@@ -168,11 +168,11 @@
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 52,
+        "merged": 54,
         "submitted": 63,
-        "open": 3,
+        "open": 1,
         "closed_unmerged": 8,
-        "commits": 65,
+        "commits": 67,
         "language": "TypeScript"
       },
       {
@@ -186,11 +186,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 31,
-        "submitted": 38,
-        "open": 3,
+        "merged": 34,
+        "submitted": 39,
+        "open": 1,
         "closed_unmerged": 4,
-        "commits": 31,
+        "commits": 34,
         "language": "TypeScript"
       },
       {
@@ -214,11 +214,20 @@
       {
         "repo": "henrygd/beszel",
         "merged": 14,
-        "submitted": 20,
-        "open": 1,
+        "submitted": 21,
+        "open": 2,
         "closed_unmerged": 5,
         "commits": 14,
         "language": "Go"
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "merged": 13,
+        "submitted": 17,
+        "open": 1,
+        "closed_unmerged": 3,
+        "commits": 13,
+        "language": "Nim"
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -228,15 +237,6 @@
         "closed_unmerged": 8,
         "commits": 12,
         "language": "TypeScript"
-      },
-      {
-        "repo": "nim-lang/Nim",
-        "merged": 12,
-        "submitted": 17,
-        "open": 2,
-        "closed_unmerged": 3,
-        "commits": 12,
-        "language": "Nim"
       },
       {
         "repo": "marketcalls/openalgo",
@@ -251,8 +251,8 @@
         "repo": "usememos/memos",
         "merged": 11,
         "submitted": 13,
-        "open": 1,
-        "closed_unmerged": 1,
+        "open": 0,
+        "closed_unmerged": 2,
         "commits": 11,
         "language": "Go"
       },
@@ -329,6 +329,15 @@
         "language": "Haskell"
       },
       {
+        "repo": "nicolargo/glances",
+        "merged": 4,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 2,
+        "commits": 5,
+        "language": "Python"
+      },
+      {
         "repo": "saltstack/salt",
         "merged": 4,
         "submitted": 5,
@@ -336,6 +345,15 @@
         "closed_unmerged": 0,
         "commits": 1,
         "language": "Python"
+      },
+      {
+        "repo": "dexidp/dex",
+        "merged": 4,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 4,
+        "language": "Go"
       },
       {
         "repo": "vitejs/vite",
@@ -374,15 +392,6 @@
         "language": "Go"
       },
       {
-        "repo": "nicolargo/glances",
-        "merged": 3,
-        "submitted": 5,
-        "open": 1,
-        "closed_unmerged": 1,
-        "commits": 3,
-        "language": "Python"
-      },
-      {
         "repo": "TarunTomar122/better-voice",
         "merged": 3,
         "submitted": 5,
@@ -390,15 +399,6 @@
         "closed_unmerged": 2,
         "commits": 3,
         "language": "Swift"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 3,
-        "submitted": 4,
-        "open": 1,
-        "closed_unmerged": 0,
-        "commits": 3,
-        "language": "Go"
       },
       {
         "repo": "fleetdm/fleet",
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "addyosmani/agent-skills",
-        "number": 878,
-        "title": "docs(skills): show one plan+tasks review in the spec-driven workflow",
-        "url": "https://github.com/addyosmani/agent-skills/pull/878",
-        "merged_at": "2026-12-22"
+        "repo": "milind-soni/OpenMausBot",
+        "number": 10062,
+        "title": "fix(server): say the lent computer is offline in the own-server lending refusal when it is",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/10062",
+        "merged_at": "2026-12-23"
+      },
+      {
+        "repo": "nim-lang/Nim",
+        "number": 26988,
+        "title": "fixes #26982; ccgcalls: handle distinct arrays passed through pointer dereferences",
+        "url": "https://github.com/nim-lang/Nim/pull/26988",
+        "merged_at": "2026-12-23"
       },
       {
         "repo": "milind-soni/OpenMausBot",
-        "number": 10181,
-        "title": "fix(approvals): match ask-a-person tools in flat and summary-resolved MCP names",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/10181",
-        "merged_at": "2026-12-22"
-      },
-      {
-        "repo": "grafana/loki",
-        "number": 26571,
-        "title": "fix(distributor): Skip write-failure log for status-200 ingestion blocks",
-        "url": "https://github.com/grafana/loki/pull/26571",
-        "merged_at": "2026-12-22"
+        "number": 10452,
+        "title": "fix(antigravity): run each bot's child with a home holding only its enabled skills",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/10452",
+        "merged_at": "2026-12-23"
       }
     ]
   },
