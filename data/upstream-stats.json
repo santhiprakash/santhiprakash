@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 353,
+    "merged": 356,
     "repos": 54,
-    "submitted": 787,
-    "open": 54,
-    "closed_unmerged": 380,
-    "commits": 402,
+    "submitted": 793,
+    "open": 56,
+    "closed_unmerged": 381,
+    "commits": 405,
     "merge_rate_pct": 44.9,
-    "last_30_days": 94,
+    "last_30_days": 90,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 77
+        "merged": 80
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 206,
+        "merged": 207,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          39
+          40
         ]
       },
       {
         "language": "Go",
-        "merged": 55,
+        "merged": 56,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          21
+          22
         ]
       },
       {
@@ -142,11 +142,11 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 24
+        "merged": 25
       },
       {
         "repo": "henrygd/beszel",
-        "merged": 14
+        "merged": 15
       },
       {
         "repo": "nim-lang/Nim",
@@ -187,8 +187,8 @@
       {
         "repo": "Emanuele-web04/synara",
         "merged": 34,
-        "submitted": 39,
-        "open": 1,
+        "submitted": 40,
+        "open": 2,
         "closed_unmerged": 4,
         "commits": 34,
         "language": "TypeScript"
@@ -204,27 +204,27 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 24,
+        "merged": 25,
         "submitted": 43,
-        "open": 2,
-        "closed_unmerged": 17,
-        "commits": 27,
+        "open": 0,
+        "closed_unmerged": 18,
+        "commits": 28,
         "language": "TypeScript"
       },
       {
         "repo": "henrygd/beszel",
-        "merged": 14,
-        "submitted": 21,
+        "merged": 15,
+        "submitted": 22,
         "open": 2,
         "closed_unmerged": 5,
-        "commits": 14,
+        "commits": 15,
         "language": "Go"
       },
       {
         "repo": "nim-lang/Nim",
         "merged": 13,
-        "submitted": 17,
-        "open": 1,
+        "submitted": 18,
+        "open": 2,
         "closed_unmerged": 3,
         "commits": 13,
         "language": "Nim"
@@ -356,6 +356,15 @@
         "language": "Go"
       },
       {
+        "repo": "lldpd/lldpd",
+        "merged": 4,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 4,
+        "language": "C"
+      },
+      {
         "repo": "vitejs/vite",
         "merged": 3,
         "submitted": 17,
@@ -417,15 +426,6 @@
         "closed_unmerged": 0,
         "commits": 3,
         "language": "Go"
-      },
-      {
-        "repo": "lldpd/lldpd",
-        "merged": 3,
-        "submitted": 3,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 3,
-        "language": "C"
       },
       {
         "repo": "nlohmann/json",
@@ -500,6 +500,15 @@
         "language": "Go"
       },
       {
+        "repo": "tox-dev/tox",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Python"
+      },
+      {
         "repo": "navidrome/navidrome",
         "merged": 2,
         "submitted": 2,
@@ -509,15 +518,6 @@
         "language": "Go"
       },
       {
-        "repo": "tox-dev/tox",
-        "merged": 2,
-        "submitted": 2,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 2,
-        "language": "Python"
-      },
-      {
         "repo": "VictoriaMetrics/VictoriaMetrics",
         "merged": 1,
         "submitted": 4,
@@ -525,6 +525,15 @@
         "closed_unmerged": 3,
         "commits": 1,
         "language": "Go"
+      },
+      {
+        "repo": "ansible/ansible-lint",
+        "merged": 1,
+        "submitted": 3,
+        "open": 2,
+        "closed_unmerged": 0,
+        "commits": 1,
+        "language": "Python"
       },
       {
         "repo": "argoproj/argo-workflows",
@@ -579,15 +588,6 @@
         "closed_unmerged": 2,
         "commits": 1,
         "language": "TypeScript"
-      },
-      {
-        "repo": "ansible/ansible-lint",
-        "merged": 1,
-        "submitted": 2,
-        "open": 1,
-        "closed_unmerged": 0,
-        "commits": 1,
-        "language": "Python"
       },
       {
         "repo": "ConardLi/garden-skills",
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 10062,
-        "title": "fix(server): say the lent computer is offline in the own-server lending refusal when it is",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/10062",
-        "merged_at": "2026-12-23"
+        "repo": "lldpd/lldpd",
+        "number": 848,
+        "title": "daemon: create the control socket lock file with 0600 permissions",
+        "url": "https://github.com/lldpd/lldpd/pull/848",
+        "merged_at": "2026-12-25"
       },
       {
-        "repo": "nim-lang/Nim",
-        "number": 26988,
-        "title": "fixes #26982; ccgcalls: handle distinct arrays passed through pointer dereferences",
-        "url": "https://github.com/nim-lang/Nim/pull/26988",
-        "merged_at": "2026-12-23"
+        "repo": "oblien/openship",
+        "number": 2177,
+        "title": "docs(troubleshooting): explain the Docker build inactivity timeout",
+        "url": "https://github.com/oblien/openship/pull/2177",
+        "merged_at": "2026-12-24"
       },
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 10452,
-        "title": "fix(antigravity): run each bot's child with a home holding only its enabled skills",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/10452",
-        "merged_at": "2026-12-23"
+        "repo": "henrygd/beszel",
+        "number": 3101,
+        "title": "fix(hub): serve the Proxmox Guests page with a 200 status",
+        "url": "https://github.com/henrygd/beszel/pull/3101",
+        "merged_at": "2026-12-24"
       }
     ]
   },
