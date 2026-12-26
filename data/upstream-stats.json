@@ -7,13 +7,13 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 356,
+    "merged": 360,
     "repos": 54,
-    "submitted": 793,
-    "open": 56,
+    "submitted": 798,
+    "open": 57,
     "closed_unmerged": 381,
-    "commits": 405,
-    "merge_rate_pct": 44.9,
+    "commits": 409,
+    "merge_rate_pct": 45.1,
     "last_30_days": 90,
     "months": [
       "2026-07",
@@ -46,32 +46,32 @@
       },
       {
         "month": "2026-12",
-        "merged": 80
+        "merged": 84
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 207,
+        "merged": 210,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          40
+          43
         ]
       },
       {
         "language": "Go",
-        "merged": 56,
+        "merged": 57,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          22
+          23
         ]
       },
       {
@@ -130,7 +130,7 @@
       },
       {
         "repo": "reactive-resume/reactive-resume",
-        "merged": 34
+        "merged": 37
       },
       {
         "repo": "Emanuele-web04/synara",
@@ -169,26 +169,26 @@
       {
         "repo": "milind-soni/OpenMausBot",
         "merged": 54,
-        "submitted": 63,
-        "open": 1,
+        "submitted": 64,
+        "open": 2,
         "closed_unmerged": 8,
         "commits": 67,
         "language": "TypeScript"
       },
       {
         "repo": "reactive-resume/reactive-resume",
-        "merged": 34,
+        "merged": 37,
         "submitted": 43,
-        "open": 3,
+        "open": 0,
         "closed_unmerged": 6,
-        "commits": 33,
+        "commits": 36,
         "language": "TypeScript"
       },
       {
         "repo": "Emanuele-web04/synara",
         "merged": 34,
-        "submitted": 40,
-        "open": 2,
+        "submitted": 41,
+        "open": 3,
         "closed_unmerged": 4,
         "commits": 34,
         "language": "TypeScript"
@@ -205,8 +205,8 @@
       {
         "repo": "oblien/openship",
         "merged": 25,
-        "submitted": 43,
-        "open": 0,
+        "submitted": 44,
+        "open": 1,
         "closed_unmerged": 18,
         "commits": 28,
         "language": "TypeScript"
@@ -311,6 +311,15 @@
         "language": "Go"
       },
       {
+        "repo": "dexidp/dex",
+        "merged": 5,
+        "submitted": 6,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 5,
+        "language": "Go"
+      },
+      {
         "repo": "mautic/mautic",
         "merged": 4,
         "submitted": 7,
@@ -345,15 +354,6 @@
         "closed_unmerged": 0,
         "commits": 1,
         "language": "Python"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 4,
-        "submitted": 4,
-        "open": 0,
-        "closed_unmerged": 0,
-        "commits": 4,
-        "language": "Go"
       },
       {
         "repo": "lldpd/lldpd",
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "lldpd/lldpd",
-        "number": 848,
-        "title": "daemon: create the control socket lock file with 0600 permissions",
-        "url": "https://github.com/lldpd/lldpd/pull/848",
-        "merged_at": "2026-12-25"
+        "repo": "reactive-resume/reactive-resume",
+        "number": 4129,
+        "title": "fix(web): show the workspace header's interview and applied dates on the account clock",
+        "url": "https://github.com/reactive-resume/reactive-resume/pull/4129",
+        "merged_at": "2026-12-26"
       },
       {
-        "repo": "oblien/openship",
-        "number": 2177,
-        "title": "docs(troubleshooting): explain the Docker build inactivity timeout",
-        "url": "https://github.com/oblien/openship/pull/2177",
-        "merged_at": "2026-12-24"
+        "repo": "reactive-resume/reactive-resume",
+        "number": 4131,
+        "title": "fix(resume): keep the sender block in Markdown cover-letter exports",
+        "url": "https://github.com/reactive-resume/reactive-resume/pull/4131",
+        "merged_at": "2026-12-26"
       },
       {
-        "repo": "henrygd/beszel",
-        "number": 3101,
-        "title": "fix(hub): serve the Proxmox Guests page with a 200 status",
-        "url": "https://github.com/henrygd/beszel/pull/3101",
-        "merged_at": "2026-12-24"
+        "repo": "reactive-resume/reactive-resume",
+        "number": 4135,
+        "title": "fix(mobile): treat a job closed without applying as not sent",
+        "url": "https://github.com/reactive-resume/reactive-resume/pull/4135",
+        "merged_at": "2026-12-26"
       }
     ]
   },

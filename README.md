@@ -7,10 +7,10 @@ I run Azure operations for client tenants, land fixes in open-source projects pe
 
 [santhiprakash.com](https://santhiprakash.com) · [LinkedIn](https://linkedin.com/in/santhiprakashb) · [YouTube](https://www.youtube.com/@santhiprakashb) · [connect@santhiprakash.com](mailto:connect@santhiprakash.com)
 
-## 356 fixes landed upstream
+## 360 fixes landed upstream
 
-Merged into other people's projects; these counts last changed 25 Dec 2026.
-GitHub attributes 405 non-merge commits on those projects' default branches.
+Merged into other people's projects; these counts last changed 26 Dec 2026.
+GitHub attributes 409 non-merge commits on those projects' default branches.
 
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/panel-lanes.svg" />
@@ -29,12 +29,12 @@ Counts come from first-party GitHub pull-request objects and commit history. `Co
 
 | Project | Contribution areas | Merged | Submitted | Commits |
 |:--|:--|:--:|:--:|:--:|
-| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | ![34 merged](https://img.shields.io/badge/merged-34-C2974A) | ![40 submitted](https://img.shields.io/badge/submitted-40-14213D) | ![34 commits](https://img.shields.io/badge/commits-34-35618E) |
-| [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | Privacy-first resume builder — forms, schema, a11y | ![34 merged](https://img.shields.io/badge/merged-34-C2974A) | ![43 submitted](https://img.shields.io/badge/submitted-43-14213D) | ![33 commits](https://img.shields.io/badge/commits-33-35618E) |
-| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | ![54 merged](https://img.shields.io/badge/merged-54-C2974A) | ![63 submitted](https://img.shields.io/badge/submitted-63-14213D) | ![67 commits](https://img.shields.io/badge/commits-67-35618E) |
+| [**Synara**](https://github.com/Emanuele-web04/synara) | Coding-agent workspace — server behavior and the web UI | ![34 merged](https://img.shields.io/badge/merged-34-C2974A) | ![41 submitted](https://img.shields.io/badge/submitted-41-14213D) | ![34 commits](https://img.shields.io/badge/commits-34-35618E) |
+| [**Reactive Resume**](https://github.com/reactive-resume/reactive-resume) | Privacy-first resume builder — forms, schema, a11y | ![37 merged](https://img.shields.io/badge/merged-37-C2974A) | ![43 submitted](https://img.shields.io/badge/submitted-43-14213D) | ![36 commits](https://img.shields.io/badge/commits-36-35618E) |
+| [**OpenMausBot**](https://github.com/milind-soni/OpenMausBot) | Agentic desktop bot — Electron, Windows/macOS edge cases | ![54 merged](https://img.shields.io/badge/merged-54-C2974A) | ![64 submitted](https://img.shields.io/badge/submitted-64-14213D) | ![67 commits](https://img.shields.io/badge/commits-67-35618E) |
 | [**Remotion**](https://github.com/remotion-dev/remotion) | Programmatic video with React | ![26 merged](https://img.shields.io/badge/merged-26-C2974A) | ![51 submitted](https://img.shields.io/badge/submitted-51-14213D) | ![26 commits](https://img.shields.io/badge/commits-26-35618E) |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) | HTML-to-video tooling for agents | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![21 submitted](https://img.shields.io/badge/submitted-21-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
-| [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | ![25 merged](https://img.shields.io/badge/merged-25-C2974A) | ![43 submitted](https://img.shields.io/badge/submitted-43-14213D) | ![28 commits](https://img.shields.io/badge/commits-28-35618E) |
+| [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | ![25 merged](https://img.shields.io/badge/merged-25-C2974A) | ![44 submitted](https://img.shields.io/badge/submitted-44-14213D) | ![28 commits](https://img.shields.io/badge/commits-28-35618E) |
 | [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![16 submitted](https://img.shields.io/badge/submitted-16-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
 | [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | ![15 merged](https://img.shields.io/badge/merged-15-C2974A) | ![22 submitted](https://img.shields.io/badge/submitted-22-14213D) | ![15 commits](https://img.shields.io/badge/commits-15-35618E) |
 | [**Prettier**](https://github.com/prettier/prettier) | Opinionated code formatting | ![8 merged](https://img.shields.io/badge/merged-8-C2974A) | ![28 submitted](https://img.shields.io/badge/submitted-28-14213D) | ![8 commits](https://img.shields.io/badge/commits-8-35618E) |
