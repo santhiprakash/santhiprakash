@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 360,
+    "merged": 362,
     "repos": 54,
     "submitted": 798,
-    "open": 57,
+    "open": 55,
     "closed_unmerged": 381,
-    "commits": 409,
-    "merge_rate_pct": 45.1,
-    "last_30_days": 90,
+    "commits": 416,
+    "merge_rate_pct": 45.4,
+    "last_30_days": 91,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 84
+        "merged": 86
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 210,
+        "merged": 211,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          43
+          44
         ]
       },
       {
@@ -76,14 +76,14 @@
       },
       {
         "language": "Python",
-        "merged": 27,
+        "merged": 28,
         "by_month": [
           7,
           5,
           1,
           3,
           6,
-          5
+          6
         ]
       },
       {
@@ -126,7 +126,7 @@
     "top_repos": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 54
+        "merged": 55
       },
       {
         "repo": "reactive-resume/reactive-resume",
@@ -168,11 +168,11 @@
     "projects": [
       {
         "repo": "milind-soni/OpenMausBot",
-        "merged": 54,
+        "merged": 55,
         "submitted": 64,
-        "open": 2,
+        "open": 1,
         "closed_unmerged": 8,
-        "commits": 67,
+        "commits": 73,
         "language": "TypeScript"
       },
       {
@@ -491,6 +491,15 @@
         "language": "Go"
       },
       {
+        "repo": "exmergo/dex",
+        "merged": 2,
+        "submitted": 3,
+        "open": 1,
+        "closed_unmerged": 0,
+        "commits": 2,
+        "language": "Python"
+      },
+      {
         "repo": "prometheus-operator/prometheus-operator",
         "merged": 2,
         "submitted": 3,
@@ -561,15 +570,6 @@
         "closed_unmerged": 1,
         "commits": 1,
         "language": "C++"
-      },
-      {
-        "repo": "exmergo/dex",
-        "merged": 1,
-        "submitted": 3,
-        "open": 2,
-        "closed_unmerged": 0,
-        "commits": 1,
-        "language": "Python"
       },
       {
         "repo": "hardbeat920/monocode",
@@ -1123,24 +1123,24 @@
     ],
     "latest": [
       {
+        "repo": "exmergo/dex",
+        "number": 1788,
+        "title": "fix(explore): read range, row and tuple types as non-numeric",
+        "url": "https://github.com/exmergo/dex/pull/1788",
+        "merged_at": "2026-12-26"
+      },
+      {
+        "repo": "milind-soni/OpenMausBot",
+        "number": 10699,
+        "title": "fix(server): keep native-log flushes and per-turn folder reads off the event loop",
+        "url": "https://github.com/milind-soni/OpenMausBot/pull/10699",
+        "merged_at": "2026-12-26"
+      },
+      {
         "repo": "reactive-resume/reactive-resume",
         "number": 4129,
         "title": "fix(web): show the workspace header's interview and applied dates on the account clock",
         "url": "https://github.com/reactive-resume/reactive-resume/pull/4129",
-        "merged_at": "2026-12-26"
-      },
-      {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4131,
-        "title": "fix(resume): keep the sender block in Markdown cover-letter exports",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4131",
-        "merged_at": "2026-12-26"
-      },
-      {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4135,
-        "title": "fix(mobile): treat a job closed without applying as not sent",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4135",
         "merged_at": "2026-12-26"
       }
     ]
