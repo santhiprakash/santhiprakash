@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 362,
+    "merged": 366,
     "repos": 54,
     "submitted": 798,
-    "open": 55,
+    "open": 51,
     "closed_unmerged": 381,
-    "commits": 416,
-    "merge_rate_pct": 45.4,
-    "last_30_days": 91,
+    "commits": 420,
+    "merge_rate_pct": 45.9,
+    "last_30_days": 94,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,20 +46,20 @@
       },
       {
         "month": "2026-12",
-        "merged": 86
+        "merged": 90
       }
     ],
     "by_language": [
       {
         "language": "TypeScript",
-        "merged": 211,
+        "merged": 215,
         "by_month": [
           40,
           44,
           33,
           27,
           23,
-          44
+          48
         ]
       },
       {
@@ -134,7 +134,7 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 34
+        "merged": 37
       },
       {
         "repo": "remotion-dev/remotion",
@@ -142,7 +142,7 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 25
+        "merged": 26
       },
       {
         "repo": "henrygd/beszel",
@@ -186,11 +186,11 @@
       },
       {
         "repo": "Emanuele-web04/synara",
-        "merged": 34,
+        "merged": 37,
         "submitted": 41,
-        "open": 3,
+        "open": 0,
         "closed_unmerged": 4,
-        "commits": 34,
+        "commits": 37,
         "language": "TypeScript"
       },
       {
@@ -204,11 +204,11 @@
       },
       {
         "repo": "oblien/openship",
-        "merged": 25,
+        "merged": 26,
         "submitted": 44,
-        "open": 1,
+        "open": 0,
         "closed_unmerged": 18,
-        "commits": 28,
+        "commits": 29,
         "language": "TypeScript"
       },
       {
@@ -1123,25 +1123,25 @@
     ],
     "latest": [
       {
-        "repo": "exmergo/dex",
-        "number": 1788,
-        "title": "fix(explore): read range, row and tuple types as non-numeric",
-        "url": "https://github.com/exmergo/dex/pull/1788",
-        "merged_at": "2026-12-26"
+        "repo": "oblien/openship",
+        "number": 2234,
+        "title": "fix(dashboard): report a failed DNS copy in the Mail console",
+        "url": "https://github.com/oblien/openship/pull/2234",
+        "merged_at": "2026-12-27"
       },
       {
-        "repo": "milind-soni/OpenMausBot",
-        "number": 10699,
-        "title": "fix(server): keep native-log flushes and per-turn folder reads off the event loop",
-        "url": "https://github.com/milind-soni/OpenMausBot/pull/10699",
-        "merged_at": "2026-12-26"
+        "repo": "Emanuele-web04/synara",
+        "number": 2821,
+        "title": "docs(marketing): add Oh My Pi to the published provider copy",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2821",
+        "merged_at": "2026-12-27"
       },
       {
-        "repo": "reactive-resume/reactive-resume",
-        "number": 4129,
-        "title": "fix(web): show the workspace header's interview and applied dates on the account clock",
-        "url": "https://github.com/reactive-resume/reactive-resume/pull/4129",
-        "merged_at": "2026-12-26"
+        "repo": "Emanuele-web04/synara",
+        "number": 2814,
+        "title": "docs(marketing): drop the unshipped /branch alias for /fork",
+        "url": "https://github.com/Emanuele-web04/synara/pull/2814",
+        "merged_at": "2026-12-27"
       }
     ]
   },
