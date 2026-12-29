@@ -7,14 +7,14 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 366,
+    "merged": 368,
     "repos": 54,
     "submitted": 798,
-    "open": 51,
+    "open": 49,
     "closed_unmerged": 381,
-    "commits": 420,
-    "merge_rate_pct": 45.9,
-    "last_30_days": 94,
+    "commits": 422,
+    "merge_rate_pct": 46.1,
+    "last_30_days": 95,
     "months": [
       "2026-07",
       "2026-08",
@@ -46,7 +46,7 @@
       },
       {
         "month": "2026-12",
-        "merged": 90
+        "merged": 92
       }
     ],
     "by_language": [
@@ -64,14 +64,14 @@
       },
       {
         "language": "Go",
-        "merged": 57,
+        "merged": 58,
         "by_month": [
           0,
           0,
           6,
           10,
           18,
-          23
+          24
         ]
       },
       {
@@ -100,14 +100,14 @@
       },
       {
         "language": "Nim",
-        "merged": 13,
+        "merged": 14,
         "by_month": [
           0,
           0,
           0,
           1,
           6,
-          6
+          7
         ]
       },
       {
@@ -150,7 +150,7 @@
       },
       {
         "repo": "nim-lang/Nim",
-        "merged": 13
+        "merged": 14
       },
       {
         "repo": "heygen-com/hyperframes",
@@ -222,11 +222,11 @@
       },
       {
         "repo": "nim-lang/Nim",
-        "merged": 13,
+        "merged": 14,
         "submitted": 18,
-        "open": 2,
+        "open": 1,
         "closed_unmerged": 3,
-        "commits": 13,
+        "commits": 14,
         "language": "Nim"
       },
       {
@@ -293,6 +293,15 @@
         "language": "Kotlin"
       },
       {
+        "repo": "dexidp/dex",
+        "merged": 6,
+        "submitted": 6,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 6,
+        "language": "Go"
+      },
+      {
         "repo": "prometheus/docs",
         "merged": 5,
         "submitted": 8,
@@ -307,15 +316,6 @@
         "submitted": 8,
         "open": 0,
         "closed_unmerged": 3,
-        "commits": 5,
-        "language": "Go"
-      },
-      {
-        "repo": "dexidp/dex",
-        "merged": 5,
-        "submitted": 6,
-        "open": 1,
-        "closed_unmerged": 0,
         "commits": 5,
         "language": "Go"
       },
@@ -1123,24 +1123,24 @@
     ],
     "latest": [
       {
+        "repo": "nim-lang/Nim",
+        "number": 27115,
+        "title": "fixes #27113; deepCopy: invoke overridden object =copy hooks",
+        "url": "https://github.com/nim-lang/Nim/pull/27115",
+        "merged_at": "2026-12-28"
+      },
+      {
+        "repo": "dexidp/dex",
+        "number": 5350,
+        "title": "fix(storage/etcd): retry conflicting updates",
+        "url": "https://github.com/dexidp/dex/pull/5350",
+        "merged_at": "2026-12-28"
+      },
+      {
         "repo": "oblien/openship",
         "number": 2234,
         "title": "fix(dashboard): report a failed DNS copy in the Mail console",
         "url": "https://github.com/oblien/openship/pull/2234",
-        "merged_at": "2026-12-27"
-      },
-      {
-        "repo": "Emanuele-web04/synara",
-        "number": 2821,
-        "title": "docs(marketing): add Oh My Pi to the published provider copy",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2821",
-        "merged_at": "2026-12-27"
-      },
-      {
-        "repo": "Emanuele-web04/synara",
-        "number": 2814,
-        "title": "docs(marketing): drop the unshipped /branch alias for /fork",
-        "url": "https://github.com/Emanuele-web04/synara/pull/2814",
         "merged_at": "2026-12-27"
       }
     ]
