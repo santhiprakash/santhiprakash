@@ -7,10 +7,10 @@ I run Azure operations for client tenants, land fixes in open-source projects pe
 
 [santhiprakash.com](https://santhiprakash.com) · [LinkedIn](https://linkedin.com/in/santhiprakashb) · [YouTube](https://www.youtube.com/@santhiprakashb) · [connect@santhiprakash.com](mailto:connect@santhiprakash.com)
 
-## 368 fixes landed upstream
+## 370 fixes landed upstream
 
-Merged into other people's projects; these counts last changed 29 Dec 2026.
-GitHub attributes 422 non-merge commits on those projects' default branches.
+Merged into other people's projects; these counts last changed 1 Jan 2027.
+GitHub attributes 424 non-merge commits on those projects' default branches.
 
 <picture>
   <source media="(min-width: 768px)" srcset="./assets/panel-lanes.svg" />
@@ -35,7 +35,7 @@ Counts come from first-party GitHub pull-request objects and commit history. `Co
 | [**Remotion**](https://github.com/remotion-dev/remotion) | Programmatic video with React | ![26 merged](https://img.shields.io/badge/merged-26-C2974A) | ![51 submitted](https://img.shields.io/badge/submitted-51-14213D) | ![26 commits](https://img.shields.io/badge/commits-26-35618E) |
 | [**HyperFrames**](https://github.com/heygen-com/hyperframes) | HTML-to-video tooling for agents | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![21 submitted](https://img.shields.io/badge/submitted-21-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
 | [**OpenShip**](https://github.com/oblien/openship) | Self-hosted deployment platform | ![26 merged](https://img.shields.io/badge/merged-26-C2974A) | ![44 submitted](https://img.shields.io/badge/submitted-44-14213D) | ![29 commits](https://img.shields.io/badge/commits-29-35618E) |
-| [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | ![12 merged](https://img.shields.io/badge/merged-12-C2974A) | ![16 submitted](https://img.shields.io/badge/submitted-16-14213D) | ![12 commits](https://img.shields.io/badge/commits-12-35618E) |
+| [**OpenAlgo**](https://github.com/marketcalls/openalgo) | Algorithmic trading platform — sandbox orders and docs | ![13 merged](https://img.shields.io/badge/merged-13-C2974A) | ![16 submitted](https://img.shields.io/badge/submitted-16-14213D) | ![13 commits](https://img.shields.io/badge/commits-13-35618E) |
 | [**Beszel**](https://github.com/henrygd/beszel) | Lightweight server monitoring | ![15 merged](https://img.shields.io/badge/merged-15-C2974A) | ![22 submitted](https://img.shields.io/badge/submitted-22-14213D) | ![15 commits](https://img.shields.io/badge/commits-15-35618E) |
 | [**Prettier**](https://github.com/prettier/prettier) | Opinionated code formatting | ![8 merged](https://img.shields.io/badge/merged-8-C2974A) | ![28 submitted](https://img.shields.io/badge/submitted-28-14213D) | ![8 commits](https://img.shields.io/badge/commits-8-35618E) |
 <!-- upstream-projects:end -->
