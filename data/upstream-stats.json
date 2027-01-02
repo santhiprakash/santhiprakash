@@ -7,13 +7,13 @@
     "santhiprakashb"
   ],
   "upstream": {
-    "merged": 370,
+    "merged": 371,
     "repos": 54,
     "submitted": 799,
-    "open": 48,
+    "open": 47,
     "closed_unmerged": 381,
-    "commits": 424,
-    "merge_rate_pct": 46.3,
+    "commits": 425,
+    "merge_rate_pct": 46.4,
     "last_30_days": 92,
     "months": [
       "2026-08",
@@ -46,7 +46,7 @@
       },
       {
         "month": "2027-01",
-        "merged": 1
+        "merged": 2
       }
     ],
     "by_language": [
@@ -76,14 +76,14 @@
       },
       {
         "language": "Python",
-        "merged": 30,
+        "merged": 31,
         "by_month": [
           5,
           1,
           3,
           6,
           7,
-          1
+          2
         ]
       },
       {
@@ -356,6 +356,15 @@
         "language": "Python"
       },
       {
+        "repo": "exmergo/dex",
+        "merged": 4,
+        "submitted": 4,
+        "open": 0,
+        "closed_unmerged": 0,
+        "commits": 4,
+        "language": "Python"
+      },
+      {
         "repo": "lldpd/lldpd",
         "merged": 4,
         "submitted": 4,
@@ -408,15 +417,6 @@
         "closed_unmerged": 2,
         "commits": 3,
         "language": "Swift"
-      },
-      {
-        "repo": "exmergo/dex",
-        "merged": 3,
-        "submitted": 4,
-        "open": 1,
-        "closed_unmerged": 0,
-        "commits": 3,
-        "language": "Python"
       },
       {
         "repo": "fleetdm/fleet",
@@ -1124,6 +1124,13 @@
     "latest": [
       {
         "repo": "exmergo/dex",
+        "number": 2251,
+        "title": "test(maintain): a reused engine forgets the inventory it read before a drop",
+        "url": "https://github.com/exmergo/dex/pull/2251",
+        "merged_at": "2027-01-01"
+      },
+      {
+        "repo": "exmergo/dex",
         "number": 1786,
         "title": "fix(maintain): never pin a cached relation the warehouse has already dropped",
         "url": "https://github.com/exmergo/dex/pull/1786",
@@ -1135,13 +1142,6 @@
         "title": "test: keep each file's limiter hits and module stores inside the file",
         "url": "https://github.com/marketcalls/openalgo/pull/2751",
         "merged_at": "2026-12-31"
-      },
-      {
-        "repo": "nim-lang/Nim",
-        "number": 27115,
-        "title": "fixes #27113; deepCopy: invoke overridden object =copy hooks",
-        "url": "https://github.com/nim-lang/Nim/pull/27115",
-        "merged_at": "2026-12-28"
       }
     ]
   },
